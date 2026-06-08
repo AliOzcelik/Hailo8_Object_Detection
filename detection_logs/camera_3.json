@@ -1,0 +1,3630 @@
+[
+  {
+    "timestamp": 1763553593.5308836,
+    "display_time": "2025-11-19 14:59:53",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553595.5503552,
+    "display_time": "2025-11-19 14:59:55",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553597.556487,
+    "display_time": "2025-11-19 14:59:57",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553599.5952225,
+    "display_time": "2025-11-19 14:59:59",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553601.602091,
+    "display_time": "2025-11-19 15:00:01",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553603.6389124,
+    "display_time": "2025-11-19 15:00:03",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553607.0013416,
+    "display_time": "2025-11-19 15:00:07",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553609.0710933,
+    "display_time": "2025-11-19 15:00:09",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553611.1197963,
+    "display_time": "2025-11-19 15:00:11",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553613.1394835,
+    "display_time": "2025-11-19 15:00:13",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553615.1599994,
+    "display_time": "2025-11-19 15:00:15",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553618.9997962,
+    "display_time": "2025-11-19 15:00:18",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553623.002533,
+    "display_time": "2025-11-19 15:00:23",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553625.0027022,
+    "display_time": "2025-11-19 15:00:25",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553627.0028281,
+    "display_time": "2025-11-19 15:00:27",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553629.0421243,
+    "display_time": "2025-11-19 15:00:29",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553632.9886372,
+    "display_time": "2025-11-19 15:00:32",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553635.0084372,
+    "display_time": "2025-11-19 15:00:35",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553644.9914093,
+    "display_time": "2025-11-19 15:00:44",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553649.0012226,
+    "display_time": "2025-11-19 15:00:49",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553652.9867988,
+    "display_time": "2025-11-19 15:00:52",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553655.0222204,
+    "display_time": "2025-11-19 15:00:55",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553659.035033,
+    "display_time": "2025-11-19 15:00:59",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553661.0716245,
+    "display_time": "2025-11-19 15:01:01",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553663.0743096,
+    "display_time": "2025-11-19 15:01:03",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553665.0809455,
+    "display_time": "2025-11-19 15:01:05",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553667.1113763,
+    "display_time": "2025-11-19 15:01:07",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553669.1125696,
+    "display_time": "2025-11-19 15:01:09",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553671.119907,
+    "display_time": "2025-11-19 15:01:11",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553673.1291113,
+    "display_time": "2025-11-19 15:01:13",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553675.1513228,
+    "display_time": "2025-11-19 15:01:15",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553677.1721382,
+    "display_time": "2025-11-19 15:01:17",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553680.974766,
+    "display_time": "2025-11-19 15:01:20",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553682.9896412,
+    "display_time": "2025-11-19 15:01:22",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553684.9930432,
+    "display_time": "2025-11-19 15:01:24",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553687.032727,
+    "display_time": "2025-11-19 15:01:27",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553689.0596452,
+    "display_time": "2025-11-19 15:01:29",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553691.0788782,
+    "display_time": "2025-11-19 15:01:31",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553693.1019504,
+    "display_time": "2025-11-19 15:01:33",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553695.1396875,
+    "display_time": "2025-11-19 15:01:35",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553697.1495178,
+    "display_time": "2025-11-19 15:01:37",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553700.9604578,
+    "display_time": "2025-11-19 15:01:40",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553702.984374,
+    "display_time": "2025-11-19 15:01:42",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553705.0301986,
+    "display_time": "2025-11-19 15:01:45",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553707.0611491,
+    "display_time": "2025-11-19 15:01:47",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553709.0658865,
+    "display_time": "2025-11-19 15:01:49",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553711.0802557,
+    "display_time": "2025-11-19 15:01:51",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553713.1096973,
+    "display_time": "2025-11-19 15:01:53",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553715.1435337,
+    "display_time": "2025-11-19 15:01:55",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553717.181822,
+    "display_time": "2025-11-19 15:01:57",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553719.211266,
+    "display_time": "2025-11-19 15:01:59",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553721.250318,
+    "display_time": "2025-11-19 15:02:01",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553723.252091,
+    "display_time": "2025-11-19 15:02:03",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553725.2619624,
+    "display_time": "2025-11-19 15:02:05",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553727.2640293,
+    "display_time": "2025-11-19 15:02:07",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553729.2699072,
+    "display_time": "2025-11-19 15:02:09",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553731.2709262,
+    "display_time": "2025-11-19 15:02:11",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553733.2911177,
+    "display_time": "2025-11-19 15:02:13",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553735.351549,
+    "display_time": "2025-11-19 15:02:15",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553737.3758852,
+    "display_time": "2025-11-19 15:02:17",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553739.4343326,
+    "display_time": "2025-11-19 15:02:19",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553741.4522905,
+    "display_time": "2025-11-19 15:02:21",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553743.4531248,
+    "display_time": "2025-11-19 15:02:23",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553745.455836,
+    "display_time": "2025-11-19 15:02:25",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553747.492714,
+    "display_time": "2025-11-19 15:02:27",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553749.5321977,
+    "display_time": "2025-11-19 15:02:29",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553751.5719643,
+    "display_time": "2025-11-19 15:02:31",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553753.6116118,
+    "display_time": "2025-11-19 15:02:33",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553755.6574779,
+    "display_time": "2025-11-19 15:02:35",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553757.6736748,
+    "display_time": "2025-11-19 15:02:37",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553759.69042,
+    "display_time": "2025-11-19 15:02:39",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553761.694186,
+    "display_time": "2025-11-19 15:02:41",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553763.6967363,
+    "display_time": "2025-11-19 15:02:43",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553765.7373297,
+    "display_time": "2025-11-19 15:02:45",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553767.7544851,
+    "display_time": "2025-11-19 15:02:47",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553769.7685533,
+    "display_time": "2025-11-19 15:02:49",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553771.7689657,
+    "display_time": "2025-11-19 15:02:51",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553773.7841096,
+    "display_time": "2025-11-19 15:02:53",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553775.8062701,
+    "display_time": "2025-11-19 15:02:55",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553777.8202033,
+    "display_time": "2025-11-19 15:02:57",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553780.9396,
+    "display_time": "2025-11-19 15:03:00",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553782.9638078,
+    "display_time": "2025-11-19 15:03:02",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553785.0029893,
+    "display_time": "2025-11-19 15:03:05",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553788.9672413,
+    "display_time": "2025-11-19 15:03:08",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553790.9868195,
+    "display_time": "2025-11-19 15:03:10",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553793.0034118,
+    "display_time": "2025-11-19 15:03:13",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553796.9699337,
+    "display_time": "2025-11-19 15:03:16",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553798.989655,
+    "display_time": "2025-11-19 15:03:18",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553801.0325627,
+    "display_time": "2025-11-19 15:03:21",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553803.0747943,
+    "display_time": "2025-11-19 15:03:23",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553805.1165717,
+    "display_time": "2025-11-19 15:03:25",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553807.1324146,
+    "display_time": "2025-11-19 15:03:27",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553809.1353612,
+    "display_time": "2025-11-19 15:03:29",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553811.2116919,
+    "display_time": "2025-11-19 15:03:31",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553820.9569848,
+    "display_time": "2025-11-19 15:03:40",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553824.9298012,
+    "display_time": "2025-11-19 15:03:44",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553826.9517531,
+    "display_time": "2025-11-19 15:03:46",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553829.032097,
+    "display_time": "2025-11-19 15:03:49",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553831.0560358,
+    "display_time": "2025-11-19 15:03:51",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553833.0697565,
+    "display_time": "2025-11-19 15:03:53",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553835.0745096,
+    "display_time": "2025-11-19 15:03:55",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553837.0812204,
+    "display_time": "2025-11-19 15:03:57",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553839.1233592,
+    "display_time": "2025-11-19 15:03:59",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553841.1857498,
+    "display_time": "2025-11-19 15:04:01",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553843.2008557,
+    "display_time": "2025-11-19 15:04:03",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553845.2072196,
+    "display_time": "2025-11-19 15:04:05",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553847.2343025,
+    "display_time": "2025-11-19 15:04:07",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553849.2366982,
+    "display_time": "2025-11-19 15:04:09",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553851.2888718,
+    "display_time": "2025-11-19 15:04:11",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553853.302572,
+    "display_time": "2025-11-19 15:04:13",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553855.3195784,
+    "display_time": "2025-11-19 15:04:15",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553857.320267,
+    "display_time": "2025-11-19 15:04:17",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553859.3615112,
+    "display_time": "2025-11-19 15:04:19",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553861.4227762,
+    "display_time": "2025-11-19 15:04:21",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553863.469654,
+    "display_time": "2025-11-19 15:04:23",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553865.5038345,
+    "display_time": "2025-11-19 15:04:25",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553867.546536,
+    "display_time": "2025-11-19 15:04:27",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553869.6265519,
+    "display_time": "2025-11-19 15:04:29",
+    "detections": {
+      "person": 2
+    },
+    "summary": "person: 2"
+  },
+  {
+    "timestamp": 1763553871.6683261,
+    "display_time": "2025-11-19 15:04:31",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553873.6874092,
+    "display_time": "2025-11-19 15:04:33",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553875.7001424,
+    "display_time": "2025-11-19 15:04:35",
+    "detections": {
+      "person": 1,
+      "chair": 1
+    },
+    "summary": "person: 1, chair: 1"
+  },
+  {
+    "timestamp": 1763553877.7119682,
+    "display_time": "2025-11-19 15:04:37",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553879.7399685,
+    "display_time": "2025-11-19 15:04:39",
+    "detections": {
+      "person": 1,
+      "chair": 1
+    },
+    "summary": "person: 1, chair: 1"
+  },
+  {
+    "timestamp": 1763553881.798837,
+    "display_time": "2025-11-19 15:04:41",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553883.8755014,
+    "display_time": "2025-11-19 15:04:43",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553885.8914397,
+    "display_time": "2025-11-19 15:04:45",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553887.8988059,
+    "display_time": "2025-11-19 15:04:47",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553889.913147,
+    "display_time": "2025-11-19 15:04:49",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553891.945582,
+    "display_time": "2025-11-19 15:04:51",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553898.5680814,
+    "display_time": "2025-11-19 15:04:58",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553900.6121936,
+    "display_time": "2025-11-19 15:05:00",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553902.6160138,
+    "display_time": "2025-11-19 15:05:02",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553904.6630015,
+    "display_time": "2025-11-19 15:05:04",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553906.6664677,
+    "display_time": "2025-11-19 15:05:06",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553908.6718009,
+    "display_time": "2025-11-19 15:05:08",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553910.69955,
+    "display_time": "2025-11-19 15:05:10",
+    "detections": {
+      "person": 1,
+      "chair": 1
+    },
+    "summary": "person: 1, chair: 1"
+  },
+  {
+    "timestamp": 1763553912.699596,
+    "display_time": "2025-11-19 15:05:12",
+    "detections": {
+      "person": 1,
+      "chair": 1
+    },
+    "summary": "person: 1, chair: 1"
+  },
+  {
+    "timestamp": 1763553914.705817,
+    "display_time": "2025-11-19 15:05:14",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553916.7614021,
+    "display_time": "2025-11-19 15:05:16",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553918.800995,
+    "display_time": "2025-11-19 15:05:18",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553920.8024733,
+    "display_time": "2025-11-19 15:05:20",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553922.82776,
+    "display_time": "2025-11-19 15:05:22",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553924.8474321,
+    "display_time": "2025-11-19 15:05:24",
+    "detections": {
+      "person": 1
+    },
+    "summary": "person: 1"
+  },
+  {
+    "timestamp": 1763553926.8530574,
+    "display_time": "2025-11-19 15:05:26",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553928.8707454,
+    "display_time": "2025-11-19 15:05:28",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553930.9246836,
+    "display_time": "2025-11-19 15:05:30",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553932.9261994,
+    "display_time": "2025-11-19 15:05:32",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553934.9279401,
+    "display_time": "2025-11-19 15:05:34",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553936.989307,
+    "display_time": "2025-11-19 15:05:36",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553939.0155525,
+    "display_time": "2025-11-19 15:05:39",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553941.03597,
+    "display_time": "2025-11-19 15:05:41",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553943.0692759,
+    "display_time": "2025-11-19 15:05:43",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553945.090183,
+    "display_time": "2025-11-19 15:05:45",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553947.0970268,
+    "display_time": "2025-11-19 15:05:47",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553950.9067476,
+    "display_time": "2025-11-19 15:05:50",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553952.9102232,
+    "display_time": "2025-11-19 15:05:52",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553958.9250338,
+    "display_time": "2025-11-19 15:05:58",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553968.9313867,
+    "display_time": "2025-11-19 15:06:08",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553970.9528816,
+    "display_time": "2025-11-19 15:06:10",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553978.9114811,
+    "display_time": "2025-11-19 15:06:18",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553980.913671,
+    "display_time": "2025-11-19 15:06:20",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553982.952444,
+    "display_time": "2025-11-19 15:06:22",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553984.9949083,
+    "display_time": "2025-11-19 15:06:24",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553986.9965653,
+    "display_time": "2025-11-19 15:06:26",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553989.0323594,
+    "display_time": "2025-11-19 15:06:29",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553991.0713658,
+    "display_time": "2025-11-19 15:06:31",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553993.1510057,
+    "display_time": "2025-11-19 15:06:33",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553995.1597543,
+    "display_time": "2025-11-19 15:06:35",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763553999.2301826,
+    "display_time": "2025-11-19 15:06:39",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554001.2397509,
+    "display_time": "2025-11-19 15:06:41",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554003.240796,
+    "display_time": "2025-11-19 15:06:43",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554005.2603393,
+    "display_time": "2025-11-19 15:06:45",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554008.901138,
+    "display_time": "2025-11-19 15:06:48",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554010.9497535,
+    "display_time": "2025-11-19 15:06:50",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554012.9862227,
+    "display_time": "2025-11-19 15:06:52",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554014.9871416,
+    "display_time": "2025-11-19 15:06:54",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554017.0393083,
+    "display_time": "2025-11-19 15:06:57",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554019.0617952,
+    "display_time": "2025-11-19 15:06:59",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554021.1015334,
+    "display_time": "2025-11-19 15:07:01",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554023.1098258,
+    "display_time": "2025-11-19 15:07:03",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554030.9020114,
+    "display_time": "2025-11-19 15:07:10",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554032.9159877,
+    "display_time": "2025-11-19 15:07:12",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554034.9489763,
+    "display_time": "2025-11-19 15:07:14",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554036.9534452,
+    "display_time": "2025-11-19 15:07:16",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554038.9707565,
+    "display_time": "2025-11-19 15:07:18",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554041.7718902,
+    "display_time": "2025-11-19 15:07:21",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554043.7937303,
+    "display_time": "2025-11-19 15:07:23",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554045.8325622,
+    "display_time": "2025-11-19 15:07:25",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554047.8580742,
+    "display_time": "2025-11-19 15:07:27",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554049.8733642,
+    "display_time": "2025-11-19 15:07:29",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554051.8960521,
+    "display_time": "2025-11-19 15:07:31",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554053.8967657,
+    "display_time": "2025-11-19 15:07:33",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554056.9009273,
+    "display_time": "2025-11-19 15:07:36",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554058.9331448,
+    "display_time": "2025-11-19 15:07:38",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554060.9711604,
+    "display_time": "2025-11-19 15:07:40",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554070.879537,
+    "display_time": "2025-11-19 15:07:50",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554072.880452,
+    "display_time": "2025-11-19 15:07:52",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554078.8921175,
+    "display_time": "2025-11-19 15:07:58",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554084.8951137,
+    "display_time": "2025-11-19 15:08:04",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554086.9301274,
+    "display_time": "2025-11-19 15:08:06",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554088.962796,
+    "display_time": "2025-11-19 15:08:08",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554091.0045319,
+    "display_time": "2025-11-19 15:08:11",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554093.0212016,
+    "display_time": "2025-11-19 15:08:13",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554096.882849,
+    "display_time": "2025-11-19 15:08:16",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554098.8875427,
+    "display_time": "2025-11-19 15:08:18",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554100.9392955,
+    "display_time": "2025-11-19 15:08:20",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554102.9608831,
+    "display_time": "2025-11-19 15:08:22",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554105.0200071,
+    "display_time": "2025-11-19 15:08:25",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554107.0658414,
+    "display_time": "2025-11-19 15:08:27",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554109.0683637,
+    "display_time": "2025-11-19 15:08:29",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554112.8857913,
+    "display_time": "2025-11-19 15:08:32",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554116.7546537,
+    "display_time": "2025-11-19 15:08:36",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554118.8719387,
+    "display_time": "2025-11-19 15:08:38",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554120.8801136,
+    "display_time": "2025-11-19 15:08:40",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554122.8823733,
+    "display_time": "2025-11-19 15:08:42",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554126.9109476,
+    "display_time": "2025-11-19 15:08:46",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554134.873115,
+    "display_time": "2025-11-19 15:08:54",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554136.8934233,
+    "display_time": "2025-11-19 15:08:56",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554138.9118621,
+    "display_time": "2025-11-19 15:08:58",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554140.9693952,
+    "display_time": "2025-11-19 15:09:00",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554143.0031428,
+    "display_time": "2025-11-19 15:09:03",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554145.0386248,
+    "display_time": "2025-11-19 15:09:05",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554147.0820723,
+    "display_time": "2025-11-19 15:09:07",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554149.0863888,
+    "display_time": "2025-11-19 15:09:09",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554151.1005938,
+    "display_time": "2025-11-19 15:09:11",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554154.868987,
+    "display_time": "2025-11-19 15:09:14",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554158.8628151,
+    "display_time": "2025-11-19 15:09:18",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554162.8742645,
+    "display_time": "2025-11-19 15:09:22",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554164.87934,
+    "display_time": "2025-11-19 15:09:24",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554166.879778,
+    "display_time": "2025-11-19 15:09:26",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554168.9039662,
+    "display_time": "2025-11-19 15:09:28",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554170.9431772,
+    "display_time": "2025-11-19 15:09:30",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554180.863306,
+    "display_time": "2025-11-19 15:09:40",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554183.7238343,
+    "display_time": "2025-11-19 15:09:43",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554185.743439,
+    "display_time": "2025-11-19 15:09:45",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554187.7489421,
+    "display_time": "2025-11-19 15:09:47",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554189.7529945,
+    "display_time": "2025-11-19 15:09:49",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554191.770069,
+    "display_time": "2025-11-19 15:09:51",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554193.7899246,
+    "display_time": "2025-11-19 15:09:53",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554195.8110154,
+    "display_time": "2025-11-19 15:09:55",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554197.8119872,
+    "display_time": "2025-11-19 15:09:57",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554199.8507671,
+    "display_time": "2025-11-19 15:09:59",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554204.8507116,
+    "display_time": "2025-11-19 15:10:04",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554208.8578758,
+    "display_time": "2025-11-19 15:10:08",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554210.8933563,
+    "display_time": "2025-11-19 15:10:10",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554212.9384632,
+    "display_time": "2025-11-19 15:10:12",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554218.8533807,
+    "display_time": "2025-11-19 15:10:18",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554221.7708535,
+    "display_time": "2025-11-19 15:10:21",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554223.81698,
+    "display_time": "2025-11-19 15:10:23",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554225.8539855,
+    "display_time": "2025-11-19 15:10:25",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554230.8807755,
+    "display_time": "2025-11-19 15:10:30",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554232.8919435,
+    "display_time": "2025-11-19 15:10:32",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554237.8144403,
+    "display_time": "2025-11-19 15:10:37",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554242.8425052,
+    "display_time": "2025-11-19 15:10:42",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554244.8588455,
+    "display_time": "2025-11-19 15:10:44",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554248.8441691,
+    "display_time": "2025-11-19 15:10:48",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554250.8794093,
+    "display_time": "2025-11-19 15:10:50",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554252.8825438,
+    "display_time": "2025-11-19 15:10:52",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554255.7671938,
+    "display_time": "2025-11-19 15:10:55",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554258.8478744,
+    "display_time": "2025-11-19 15:10:58",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554262.8616426,
+    "display_time": "2025-11-19 15:11:02",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554264.9000843,
+    "display_time": "2025-11-19 15:11:04",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554274.8372757,
+    "display_time": "2025-11-19 15:11:14",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554278.8451774,
+    "display_time": "2025-11-19 15:11:18",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554280.8507495,
+    "display_time": "2025-11-19 15:11:20",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554293.7687132,
+    "display_time": "2025-11-19 15:11:33",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554298.8310676,
+    "display_time": "2025-11-19 15:11:38",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554302.8386297,
+    "display_time": "2025-11-19 15:11:42",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554306.8269343,
+    "display_time": "2025-11-19 15:11:46",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554309.7647867,
+    "display_time": "2025-11-19 15:11:49",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554320.8620257,
+    "display_time": "2025-11-19 15:12:00",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554322.865989,
+    "display_time": "2025-11-19 15:12:02",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554332.8112526,
+    "display_time": "2025-11-19 15:12:12",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554338.8286092,
+    "display_time": "2025-11-19 15:12:18",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554342.8106704,
+    "display_time": "2025-11-19 15:12:22",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554358.8037682,
+    "display_time": "2025-11-19 15:12:38",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554362.8186595,
+    "display_time": "2025-11-19 15:12:42",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554368.811172,
+    "display_time": "2025-11-19 15:12:48",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554370.8299186,
+    "display_time": "2025-11-19 15:12:50",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554378.8125236,
+    "display_time": "2025-11-19 15:12:58",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554380.851222,
+    "display_time": "2025-11-19 15:13:00",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554382.9050677,
+    "display_time": "2025-11-19 15:13:02",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554388.8088782,
+    "display_time": "2025-11-19 15:13:08",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554392.761355,
+    "display_time": "2025-11-19 15:13:12",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554394.8010614,
+    "display_time": "2025-11-19 15:13:14",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554396.806717,
+    "display_time": "2025-11-19 15:13:16",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554398.9010935,
+    "display_time": "2025-11-19 15:13:18",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554400.9634914,
+    "display_time": "2025-11-19 15:13:20",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554402.9638944,
+    "display_time": "2025-11-19 15:13:22",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554404.9794278,
+    "display_time": "2025-11-19 15:13:24",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554407.003226,
+    "display_time": "2025-11-19 15:13:27",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554409.0807114,
+    "display_time": "2025-11-19 15:13:29",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554414.8933935,
+    "display_time": "2025-11-19 15:13:34",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554416.9389143,
+    "display_time": "2025-11-19 15:13:36",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554418.9829838,
+    "display_time": "2025-11-19 15:13:38",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554422.7945364,
+    "display_time": "2025-11-19 15:13:42",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554424.8103025,
+    "display_time": "2025-11-19 15:13:44",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554426.8351462,
+    "display_time": "2025-11-19 15:13:46",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554430.7966359,
+    "display_time": "2025-11-19 15:13:50",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554436.791024,
+    "display_time": "2025-11-19 15:13:56",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554440.802849,
+    "display_time": "2025-11-19 15:14:00",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554442.8104787,
+    "display_time": "2025-11-19 15:14:02",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554444.8106008,
+    "display_time": "2025-11-19 15:14:04",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554446.8488226,
+    "display_time": "2025-11-19 15:14:06",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554448.872292,
+    "display_time": "2025-11-19 15:14:08",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554460.7900152,
+    "display_time": "2025-11-19 15:14:20",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554464.7987258,
+    "display_time": "2025-11-19 15:14:24",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554468.7797396,
+    "display_time": "2025-11-19 15:14:28",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554472.7856386,
+    "display_time": "2025-11-19 15:14:32",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554474.7946508,
+    "display_time": "2025-11-19 15:14:34",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554476.830713,
+    "display_time": "2025-11-19 15:14:36",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554478.9087195,
+    "display_time": "2025-11-19 15:14:38",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554480.9665592,
+    "display_time": "2025-11-19 15:14:40",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554482.9994476,
+    "display_time": "2025-11-19 15:14:42",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554485.7424946,
+    "display_time": "2025-11-19 15:14:45",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554487.7427988,
+    "display_time": "2025-11-19 15:14:47",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554489.7468674,
+    "display_time": "2025-11-19 15:14:49",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554492.761492,
+    "display_time": "2025-11-19 15:14:52",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554494.781441,
+    "display_time": "2025-11-19 15:14:54",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554496.8385274,
+    "display_time": "2025-11-19 15:14:56",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554498.8602371,
+    "display_time": "2025-11-19 15:14:58",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554500.88964,
+    "display_time": "2025-11-19 15:15:00",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554504.8132038,
+    "display_time": "2025-11-19 15:15:04",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554508.7709496,
+    "display_time": "2025-11-19 15:15:08",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554510.834511,
+    "display_time": "2025-11-19 15:15:10",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554514.770909,
+    "display_time": "2025-11-19 15:15:14",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554518.749824,
+    "display_time": "2025-11-19 15:15:18",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554520.7750165,
+    "display_time": "2025-11-19 15:15:20",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554522.781125,
+    "display_time": "2025-11-19 15:15:22",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554524.8115656,
+    "display_time": "2025-11-19 15:15:24",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554526.8210523,
+    "display_time": "2025-11-19 15:15:26",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554528.8514385,
+    "display_time": "2025-11-19 15:15:28",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554542.7668855,
+    "display_time": "2025-11-19 15:15:42",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554547.7253788,
+    "display_time": "2025-11-19 15:15:47",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554550.7794569,
+    "display_time": "2025-11-19 15:15:50",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554552.780038,
+    "display_time": "2025-11-19 15:15:52",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554560.7888806,
+    "display_time": "2025-11-19 15:16:00",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554562.7892375,
+    "display_time": "2025-11-19 15:16:02",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554570.7900448,
+    "display_time": "2025-11-19 15:16:10",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554574.7502434,
+    "display_time": "2025-11-19 15:16:14",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554576.7609322,
+    "display_time": "2025-11-19 15:16:16",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554580.7694473,
+    "display_time": "2025-11-19 15:16:20",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554582.789882,
+    "display_time": "2025-11-19 15:16:22",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554584.8489208,
+    "display_time": "2025-11-19 15:16:24",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554594.7508597,
+    "display_time": "2025-11-19 15:16:34",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554596.7584507,
+    "display_time": "2025-11-19 15:16:36",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554598.773666,
+    "display_time": "2025-11-19 15:16:38",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554600.7925732,
+    "display_time": "2025-11-19 15:16:40",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554602.8040676,
+    "display_time": "2025-11-19 15:16:42",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554604.8446333,
+    "display_time": "2025-11-19 15:16:44",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554606.8791375,
+    "display_time": "2025-11-19 15:16:46",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554608.9215388,
+    "display_time": "2025-11-19 15:16:48",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554610.9629264,
+    "display_time": "2025-11-19 15:16:50",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554614.7556038,
+    "display_time": "2025-11-19 15:16:54",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554616.771001,
+    "display_time": "2025-11-19 15:16:56",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554618.8398273,
+    "display_time": "2025-11-19 15:16:58",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554623.7206893,
+    "display_time": "2025-11-19 15:17:03",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554626.7498355,
+    "display_time": "2025-11-19 15:17:06",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554628.750471,
+    "display_time": "2025-11-19 15:17:08",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554656.7592654,
+    "display_time": "2025-11-19 15:17:36",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554658.788969,
+    "display_time": "2025-11-19 15:17:38",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554660.8287477,
+    "display_time": "2025-11-19 15:17:40",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554672.7512321,
+    "display_time": "2025-11-19 15:17:52",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554674.7722723,
+    "display_time": "2025-11-19 15:17:54",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554676.8550057,
+    "display_time": "2025-11-19 15:17:56",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554678.8726885,
+    "display_time": "2025-11-19 15:17:58",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554680.8922203,
+    "display_time": "2025-11-19 15:18:00",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554682.892713,
+    "display_time": "2025-11-19 15:18:02",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554685.0638373,
+    "display_time": "2025-11-19 15:18:05",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554687.0712879,
+    "display_time": "2025-11-19 15:18:07",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554689.0982494,
+    "display_time": "2025-11-19 15:18:09",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554691.1105566,
+    "display_time": "2025-11-19 15:18:11",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554693.110578,
+    "display_time": "2025-11-19 15:18:13",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554697.0048344,
+    "display_time": "2025-11-19 15:18:17",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554701.0400403,
+    "display_time": "2025-11-19 15:18:21",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554703.0591848,
+    "display_time": "2025-11-19 15:18:23",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554705.1209989,
+    "display_time": "2025-11-19 15:18:25",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554707.1623592,
+    "display_time": "2025-11-19 15:18:27",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554709.2008836,
+    "display_time": "2025-11-19 15:18:29",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554711.2392707,
+    "display_time": "2025-11-19 15:18:31",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554715.0000799,
+    "display_time": "2025-11-19 15:18:35",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554717.0186052,
+    "display_time": "2025-11-19 15:18:37",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554719.042919,
+    "display_time": "2025-11-19 15:18:39",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554721.0821211,
+    "display_time": "2025-11-19 15:18:41",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554723.0823174,
+    "display_time": "2025-11-19 15:18:43",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554725.1051657,
+    "display_time": "2025-11-19 15:18:45",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554729.0002298,
+    "display_time": "2025-11-19 15:18:49",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554731.018974,
+    "display_time": "2025-11-19 15:18:51",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554733.0445578,
+    "display_time": "2025-11-19 15:18:53",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554735.11912,
+    "display_time": "2025-11-19 15:18:55",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554737.1585984,
+    "display_time": "2025-11-19 15:18:57",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554739.1589112,
+    "display_time": "2025-11-19 15:18:59",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554741.1607323,
+    "display_time": "2025-11-19 15:19:01",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554743.1638546,
+    "display_time": "2025-11-19 15:19:03",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554745.169997,
+    "display_time": "2025-11-19 15:19:05",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554747.1999846,
+    "display_time": "2025-11-19 15:19:07",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554749.2021348,
+    "display_time": "2025-11-19 15:19:09",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554751.2313452,
+    "display_time": "2025-11-19 15:19:11",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554753.2420862,
+    "display_time": "2025-11-19 15:19:13",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554755.2731571,
+    "display_time": "2025-11-19 15:19:15",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554758.9920597,
+    "display_time": "2025-11-19 15:19:18",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554770.9907598,
+    "display_time": "2025-11-19 15:19:30",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554773.0289521,
+    "display_time": "2025-11-19 15:19:33",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554775.0817032,
+    "display_time": "2025-11-19 15:19:35",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554777.1020656,
+    "display_time": "2025-11-19 15:19:37",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554779.1799586,
+    "display_time": "2025-11-19 15:19:39",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554781.181804,
+    "display_time": "2025-11-19 15:19:41",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554783.1984127,
+    "display_time": "2025-11-19 15:19:43",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554788.961779,
+    "display_time": "2025-11-19 15:19:48",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554790.987078,
+    "display_time": "2025-11-19 15:19:50",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554792.996307,
+    "display_time": "2025-11-19 15:19:52",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554795.0136662,
+    "display_time": "2025-11-19 15:19:55",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554797.0580678,
+    "display_time": "2025-11-19 15:19:57",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554799.059491,
+    "display_time": "2025-11-19 15:19:59",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554801.0981646,
+    "display_time": "2025-11-19 15:20:01",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554804.792653,
+    "display_time": "2025-11-19 15:20:04",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554806.8227952,
+    "display_time": "2025-11-19 15:20:06",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554808.8391697,
+    "display_time": "2025-11-19 15:20:08",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554810.840007,
+    "display_time": "2025-11-19 15:20:10",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554812.8738246,
+    "display_time": "2025-11-19 15:20:12",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554814.900557,
+    "display_time": "2025-11-19 15:20:14",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554816.938641,
+    "display_time": "2025-11-19 15:20:16",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554818.9587393,
+    "display_time": "2025-11-19 15:20:18",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554822.9791338,
+    "display_time": "2025-11-19 15:20:22",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554824.981478,
+    "display_time": "2025-11-19 15:20:24",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554827.0021324,
+    "display_time": "2025-11-19 15:20:27",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554829.0180843,
+    "display_time": "2025-11-19 15:20:29",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554831.0829113,
+    "display_time": "2025-11-19 15:20:31",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554833.108533,
+    "display_time": "2025-11-19 15:20:33",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554835.1325378,
+    "display_time": "2025-11-19 15:20:35",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554840.990008,
+    "display_time": "2025-11-19 15:20:40",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554848.9707217,
+    "display_time": "2025-11-19 15:20:48",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554850.9889443,
+    "display_time": "2025-11-19 15:20:50",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554853.010323,
+    "display_time": "2025-11-19 15:20:53",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554855.090017,
+    "display_time": "2025-11-19 15:20:55",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554857.129745,
+    "display_time": "2025-11-19 15:20:57",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554859.1366549,
+    "display_time": "2025-11-19 15:20:59",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554861.1490638,
+    "display_time": "2025-11-19 15:21:01",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554863.1684017,
+    "display_time": "2025-11-19 15:21:03",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554865.1709116,
+    "display_time": "2025-11-19 15:21:05",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554867.1829355,
+    "display_time": "2025-11-19 15:21:07",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554869.2010472,
+    "display_time": "2025-11-19 15:21:09",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554871.208314,
+    "display_time": "2025-11-19 15:21:11",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554873.2429507,
+    "display_time": "2025-11-19 15:21:13",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554875.2597504,
+    "display_time": "2025-11-19 15:21:15",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554877.2810068,
+    "display_time": "2025-11-19 15:21:17",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554879.281077,
+    "display_time": "2025-11-19 15:21:19",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554882.8092399,
+    "display_time": "2025-11-19 15:21:22",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554884.8406992,
+    "display_time": "2025-11-19 15:21:24",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554886.8456378,
+    "display_time": "2025-11-19 15:21:26",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554888.86295,
+    "display_time": "2025-11-19 15:21:28",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554890.9185367,
+    "display_time": "2025-11-19 15:21:30",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  },
+  {
+    "timestamp": 1763554896.9934204,
+    "display_time": "2025-11-19 15:21:36",
+    "detections": {
+      "chair": 1
+    },
+    "summary": "chair: 1"
+  }
+]
