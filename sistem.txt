@@ -1,0 +1,2 @@
+kameraların çalıştığı arayüzü açmak için terminalde kodların bulunduğu dosyaya gidip tırnak içindeki "./camera.sh" çalıştırın.
+Log kayıtlarını görüntülemek için de yine aynı şekilde terminalde kodların bulunduğu dosyaya gidip tırnak içindeki "./logs.sh" çalıştırın.

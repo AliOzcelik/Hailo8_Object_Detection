@@ -1,0 +1,546 @@
+[2025-11-05 12:20:30.558] [799076] [HailoRT] [info] [vdevice.cpp:535] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: NONE, multi_process_service: false
+[2025-11-05 12:20:30.571] [799076] [HailoRT] [info] [device.cpp:51] [Device] OS Version: Linux 6.8.0-87-generic #88~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Oct 14 14:03:14 UTC 2 x86_64
+[2025-11-05 12:20:30.571] [799076] [HailoRT] [info] [control.cpp:113] [control__parse_identify_results] firmware_version is: 4.23.0
+[2025-11-05 12:20:30.571] [799076] [HailoRT] [info] [vdevice.cpp:682] [create] VDevice Infos: 0000:06:00.0
+[2025-11-05 12:20:30.577] [799076] [HailoRT] [info] [internal_buffer_manager.cpp:75] [print_execution_results] Default Internal buffer planner failed to meet requirements
+[2025-11-05 12:20:30.577] [799076] [HailoRT] [info] [internal_buffer_manager.cpp:86] [print_execution_results] Default Internal buffer planner executed successfully
+[2025-11-05 12:20:30.593] [799076] [HailoRT] [info] [device_internal.cpp:57] [configure] Configuring HEF took 22.06804 milliseconds
+[2025-11-05 12:20:30.594] [799076] [HailoRT] [info] [vdevice.cpp:780] [configure] Configuring HEF on VDevice took 22.469596 milliseconds
+[2025-11-05 12:20:30.595] [799076] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov8n took 0.405745 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-05 12:20:30.595] [799076] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov8n took 0.417504 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-05 12:20:30.595] [799076] [HailoRT] [info] [edge_elements.cpp:52] [create] Created (HwWriteEl3yolov8n/input_layer1 | hw_frame_size: 1228800)
+[2025-11-05 12:20:30.595] [799076] [HailoRT] [info] [queue_elements.cpp:284] [create] Created (PushQEl3yolov8n/input_layer1 | timeout: 10s)
+[2025-11-05 12:20:30.595] [799076] [HailoRT] [info] [filter_elements.cpp:101] [create] Created (PreInferEl3yolov8n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3))
+[2025-11-05 12:20:30.595] [799076] [HailoRT] [info] [vstream.cpp:754] [InputVStreamImpl] Creating yolov8n/input_layer1...
+[2025-11-05 12:20:30.595] [799076] [HailoRT] [info] [vstream_builder.cpp:102] [create_inputs] Input pipeline 'yolov8n/input_layer1': (PreInferEl3yolov8n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3)) >> (PushQEl3yolov8n/input_layer1 | timeout: 10s) >> (HwWriteEl3yolov8n/input_layer1 | hw_frame_size: 1228800) >> HW
+[2025-11-05 12:20:30.595] [799076] [HailoRT] [info] [multi_io_elements.cpp:135] [create] Created (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640)
+[2025-11-05 12:20:30.595] [799076] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl1yolov8n/conv41_97 | hw_frame_size: 409600)
+[2025-11-05 12:20:30.595] [799076] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms1yolov8n/conv41_97 | timeout: 10s)
+[2025-11-05 12:20:30.595] [799076] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl0yolov8n/conv42_97 | hw_frame_size: 512000)
+[2025-11-05 12:20:30.595] [799076] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms0yolov8n/conv42_97 | timeout: 10s)
+[2025-11-05 12:20:30.595] [799076] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl4yolov8n/conv52_97 | hw_frame_size: 102400)
+[2025-11-05 12:20:30.596] [799076] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms4yolov8n/conv52_97 | timeout: 10s)
+[2025-11-05 12:20:30.596] [799076] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl2yolov8n/conv53_97 | hw_frame_size: 128000)
+[2025-11-05 12:20:30.596] [799076] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms2yolov8n/conv53_97 | timeout: 10s)
+[2025-11-05 12:20:30.596] [799076] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl6yolov8n/conv62_97 | hw_frame_size: 30720)
+[2025-11-05 12:20:30.596] [799076] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms6yolov8n/conv62_97 | timeout: 10s)
+[2025-11-05 12:20:30.596] [799076] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl5yolov8n/conv63_97 | hw_frame_size: 38400)
+[2025-11-05 12:20:30.596] [799076] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms5yolov8n/conv63_97 | timeout: 10s)
+[2025-11-05 12:20:30.596] [799076] [HailoRT] [info] [queue_elements.cpp:800] [create] Created (UserBufQEl_post_infer0yolov8n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-05 12:20:30.596] [799076] [HailoRT] [info] [vstream.cpp:1114] [OutputVStreamImpl] Creating yolov8n/yolov8_nms_postprocess...
+[2025-11-05 12:20:30.596] [799076] [HailoRT] [info] [vstream_builder.cpp:622] [create_output_post_process_nms] Output pipeline 'yolov8n/yolov8_nms_postprocess': HW >> (HwReadEl1yolov8n/conv41_97 | hw_frame_size: 409600) >> (PullQEl_nms1yolov8n/conv41_97) >> (HwReadEl0yolov8n/conv42_97 | hw_frame_size: 512000) >> (PullQEl_nms0yolov8n/conv42_97) >> (HwReadEl4yolov8n/conv52_97 | hw_frame_size: 102400) >> (PullQEl_nms4yolov8n/conv52_97) >> (HwReadEl2yolov8n/conv53_97 | hw_frame_size: 128000) >> (PullQEl_nms2yolov8n/conv53_97) >> (HwReadEl6yolov8n/conv62_97 | hw_frame_size: 30720) >> (PullQEl_nms6yolov8n/conv62_97) >> (HwReadEl5yolov8n/conv63_97 | hw_frame_size: 38400) >> (PullQEl_nms5yolov8n/conv63_97) >> (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640) >> (UserBufQEl_post_infer0yolov8n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-19 14:52:37.367] [17192] [HailoRT] [error] [file_utils.cpp:124] [open] CHECK failed - Failed opening file, path: yolov8n.hef
+[2025-11-19 14:52:37.367] [17192] [HailoRT] [error] [hef.cpp:560] [parse_hef_file] CHECK_SUCCESS failed with status=HAILO_OPEN_FILE_FAILURE(13)
+[2025-11-19 14:52:37.367] [17192] [HailoRT] [error] [hef.cpp:1060] [Impl] Failed parsing HEF file
+[2025-11-19 14:52:37.367] [17192] [HailoRT] [error] [hef.cpp:333] [create] Failed creating HEF
+[2025-11-19 14:52:37.367] [17192] [HailoRT] [error] [hef.cpp:168] [create] CHECK_SUCCESS failed with status=HAILO_OPEN_FILE_FAILURE(13)
+[2025-11-19 14:52:41.333] [17205] [HailoRT] [error] [file_utils.cpp:124] [open] CHECK failed - Failed opening file, path: yolov8n.hef
+[2025-11-19 14:52:41.334] [17205] [HailoRT] [error] [hef.cpp:560] [parse_hef_file] CHECK_SUCCESS failed with status=HAILO_OPEN_FILE_FAILURE(13)
+[2025-11-19 14:52:41.334] [17205] [HailoRT] [error] [hef.cpp:1060] [Impl] Failed parsing HEF file
+[2025-11-19 14:52:41.334] [17205] [HailoRT] [error] [hef.cpp:333] [create] Failed creating HEF
+[2025-11-19 14:52:41.334] [17205] [HailoRT] [error] [hef.cpp:168] [create] CHECK_SUCCESS failed with status=HAILO_OPEN_FILE_FAILURE(13)
+[2025-11-19 14:52:45.436] [17207] [HailoRT] [error] [file_utils.cpp:124] [open] CHECK failed - Failed opening file, path: yolov8n.hef
+[2025-11-19 14:52:45.436] [17207] [HailoRT] [error] [hef.cpp:560] [parse_hef_file] CHECK_SUCCESS failed with status=HAILO_OPEN_FILE_FAILURE(13)
+[2025-11-19 14:52:45.436] [17207] [HailoRT] [error] [hef.cpp:1060] [Impl] Failed parsing HEF file
+[2025-11-19 14:52:45.436] [17207] [HailoRT] [error] [hef.cpp:333] [create] Failed creating HEF
+[2025-11-19 14:52:45.436] [17207] [HailoRT] [error] [hef.cpp:168] [create] CHECK_SUCCESS failed with status=HAILO_OPEN_FILE_FAILURE(13)
+[2025-11-19 14:53:00.464] [17253] [HailoRT] [info] [vdevice.cpp:535] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: NONE, multi_process_service: false
+[2025-11-19 14:53:00.477] [17253] [HailoRT] [info] [device.cpp:51] [Device] OS Version: Linux 6.8.0-87-generic #88~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Oct 14 14:03:14 UTC 2 x86_64
+[2025-11-19 14:53:00.477] [17253] [HailoRT] [info] [control.cpp:113] [control__parse_identify_results] firmware_version is: 4.23.0
+[2025-11-19 14:53:00.477] [17253] [HailoRT] [info] [vdevice.cpp:682] [create] VDevice Infos: 0000:04:00.0
+[2025-11-19 14:53:00.484] [17253] [HailoRT] [info] [internal_buffer_manager.cpp:77] [print_execution_results] Planned internal buffer memory: CMA=0 CMA-Desc=327680 Pinned=1180160. memory to edge layer usage factor is 1
+[2025-11-19 14:53:00.484] [17253] [HailoRT] [info] [internal_buffer_manager.cpp:86] [print_execution_results] Default Internal buffer planner executed successfully
+[2025-11-19 14:53:00.506] [17253] [HailoRT] [info] [device_internal.cpp:57] [configure] Configuring HEF took 28.299622 milliseconds
+[2025-11-19 14:53:00.507] [17253] [HailoRT] [info] [vdevice.cpp:780] [configure] Configuring HEF on VDevice took 29.006618 milliseconds
+[2025-11-19 14:53:00.508] [17253] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov11n took 0.420081 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-19 14:53:00.508] [17253] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov11n took 0.433104 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-19 14:53:00.508] [17253] [HailoRT] [info] [edge_elements.cpp:52] [create] Created (HwWriteEl8yolov11n/input_layer1 | hw_frame_size: 1228800)
+[2025-11-19 14:53:00.508] [17253] [HailoRT] [info] [queue_elements.cpp:284] [create] Created (PushQEl8yolov11n/input_layer1 | timeout: 10s)
+[2025-11-19 14:53:00.508] [17253] [HailoRT] [info] [filter_elements.cpp:101] [create] Created (PreInferEl8yolov11n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3))
+[2025-11-19 14:53:00.508] [17253] [HailoRT] [info] [vstream.cpp:754] [InputVStreamImpl] Creating yolov11n/input_layer1...
+[2025-11-19 14:53:00.508] [17253] [HailoRT] [info] [vstream_builder.cpp:102] [create_inputs] Input pipeline 'yolov11n/input_layer1': (PreInferEl8yolov11n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3)) >> (PushQEl8yolov11n/input_layer1 | timeout: 10s) >> (HwWriteEl8yolov11n/input_layer1 | hw_frame_size: 1228800) >> HW
+[2025-11-19 14:53:00.509] [17253] [HailoRT] [info] [multi_io_elements.cpp:135] [create] Created (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640)
+[2025-11-19 14:53:00.509] [17253] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl3yolov11n/conv51_143 | hw_frame_size: 409600)
+[2025-11-19 14:53:00.509] [17253] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms3yolov11n/conv51_143 | timeout: 10s)
+[2025-11-19 14:53:00.509] [17253] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl12yolov11n/conv54_143 | hw_frame_size: 512000)
+[2025-11-19 14:53:00.509] [17253] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms12yolov11n/conv54_143 | timeout: 10s)
+[2025-11-19 14:53:00.509] [17253] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl15yolov11n/conv62_143 | hw_frame_size: 102400)
+[2025-11-19 14:53:00.509] [17253] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms15yolov11n/conv62_143 | timeout: 10s)
+[2025-11-19 14:53:00.509] [17253] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl13yolov11n/conv65_143 | hw_frame_size: 128000)
+[2025-11-19 14:53:00.509] [17253] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms13yolov11n/conv65_143 | timeout: 10s)
+[2025-11-19 14:53:00.509] [17253] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl1yolov11n/conv77_143 | hw_frame_size: 30720)
+[2025-11-19 14:53:00.509] [17253] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms1yolov11n/conv77_143 | timeout: 10s)
+[2025-11-19 14:53:00.509] [17253] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl0yolov11n/conv80_143 | hw_frame_size: 38400)
+[2025-11-19 14:53:00.509] [17253] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms0yolov11n/conv80_143 | timeout: 10s)
+[2025-11-19 14:53:00.509] [17253] [HailoRT] [info] [queue_elements.cpp:800] [create] Created (UserBufQEl_post_infer0yolov11n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-19 14:53:00.509] [17253] [HailoRT] [info] [vstream.cpp:1114] [OutputVStreamImpl] Creating yolov11n/yolov8_nms_postprocess...
+[2025-11-19 14:53:00.509] [17253] [HailoRT] [info] [vstream_builder.cpp:622] [create_output_post_process_nms] Output pipeline 'yolov11n/yolov8_nms_postprocess': HW >> (HwReadEl3yolov11n/conv51_143 | hw_frame_size: 409600) >> (PullQEl_nms3yolov11n/conv51_143) >> (HwReadEl12yolov11n/conv54_143 | hw_frame_size: 512000) >> (PullQEl_nms12yolov11n/conv54_143) >> (HwReadEl15yolov11n/conv62_143 | hw_frame_size: 102400) >> (PullQEl_nms15yolov11n/conv62_143) >> (HwReadEl13yolov11n/conv65_143 | hw_frame_size: 128000) >> (PullQEl_nms13yolov11n/conv65_143) >> (HwReadEl1yolov11n/conv77_143 | hw_frame_size: 30720) >> (PullQEl_nms1yolov11n/conv77_143) >> (HwReadEl0yolov11n/conv80_143 | hw_frame_size: 38400) >> (PullQEl_nms0yolov11n/conv80_143) >> (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640) >> (UserBufQEl_post_infer0yolov11n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-19 14:53:06.704] [17261] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:53:06.704] [17259] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:53:06.704] [17259] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:53:06.704] [17261] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:53:06.704] [17261] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms15yolov11n/conv62_143 was aborted!
+[2025-11-19 14:53:06.704] [17259] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms3yolov11n/conv51_143 was aborted!
+[2025-11-19 14:53:06.704] [17264] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:53:06.704] [17264] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:53:06.704] [17260] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:53:06.704] [17263] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:53:06.704] [17264] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms0yolov11n/conv80_143 was aborted!
+[2025-11-19 14:53:06.704] [17262] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:53:06.704] [17262] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:53:06.704] [17263] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:53:06.704] [17262] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms13yolov11n/conv65_143 was aborted!
+[2025-11-19 14:53:06.704] [17263] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms1yolov11n/conv77_143 was aborted!
+[2025-11-19 14:53:06.704] [17260] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:53:06.704] [17260] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms12yolov11n/conv54_143 was aborted!
+[2025-11-19 14:53:06.704] [17265] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element UserBufQEl_post_infer0yolov11n/yolov8_nms_postprocess is not running anymore, exiting..
+[2025-11-19 14:53:06.704] [17253] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element UserBufQEl_post_infer0yolov11n/yolov8_nms_postprocess has 0 frames in his Queue on destruction
+[2025-11-19 14:53:06.705] [17264] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms0yolov11n/conv80_143 is not running anymore, exiting..
+[2025-11-19 14:53:06.705] [17253] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms0yolov11n/conv80_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:53:06.705] [17263] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms1yolov11n/conv77_143 is not running anymore, exiting..
+[2025-11-19 14:53:06.705] [17253] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms1yolov11n/conv77_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:53:06.705] [17262] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms13yolov11n/conv65_143 is not running anymore, exiting..
+[2025-11-19 14:53:06.705] [17253] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms13yolov11n/conv65_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:53:06.705] [17261] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms15yolov11n/conv62_143 is not running anymore, exiting..
+[2025-11-19 14:53:06.705] [17253] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms15yolov11n/conv62_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:53:06.705] [17260] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms12yolov11n/conv54_143 is not running anymore, exiting..
+[2025-11-19 14:53:06.705] [17253] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms12yolov11n/conv54_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:53:06.705] [17259] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms3yolov11n/conv51_143 is not running anymore, exiting..
+[2025-11-19 14:53:06.705] [17253] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms3yolov11n/conv51_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:53:06.705] [17258] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PushQEl8yolov11n/input_layer1 is not running anymore, exiting..
+[2025-11-19 14:53:06.705] [17253] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PushQEl8yolov11n/input_layer1 has 0 frames in his Queue on destruction
+[2025-11-19 14:53:06.706] [17253] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.467647 ms
+[2025-11-19 14:53:06.706] [17253] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.47949 ms
+[2025-11-19 14:54:08.174] [17339] [HailoRT] [info] [vdevice.cpp:535] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: NONE, multi_process_service: false
+[2025-11-19 14:54:08.186] [17339] [HailoRT] [info] [device.cpp:51] [Device] OS Version: Linux 6.8.0-87-generic #88~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Oct 14 14:03:14 UTC 2 x86_64
+[2025-11-19 14:54:08.186] [17339] [HailoRT] [info] [control.cpp:113] [control__parse_identify_results] firmware_version is: 4.23.0
+[2025-11-19 14:54:08.186] [17339] [HailoRT] [info] [vdevice.cpp:682] [create] VDevice Infos: 0000:04:00.0
+[2025-11-19 14:54:08.192] [17339] [HailoRT] [info] [internal_buffer_manager.cpp:77] [print_execution_results] Planned internal buffer memory: CMA=0 CMA-Desc=327680 Pinned=1180160. memory to edge layer usage factor is 1
+[2025-11-19 14:54:08.192] [17339] [HailoRT] [info] [internal_buffer_manager.cpp:86] [print_execution_results] Default Internal buffer planner executed successfully
+[2025-11-19 14:54:08.214] [17339] [HailoRT] [info] [device_internal.cpp:57] [configure] Configuring HEF took 27.979343 milliseconds
+[2025-11-19 14:54:08.214] [17339] [HailoRT] [info] [vdevice.cpp:780] [configure] Configuring HEF on VDevice took 28.286001 milliseconds
+[2025-11-19 14:54:08.219] [17339] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov11n took 0.490546 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-19 14:54:08.219] [17339] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov11n took 0.508178 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-19 14:54:08.219] [17339] [HailoRT] [info] [edge_elements.cpp:52] [create] Created (HwWriteEl8yolov11n/input_layer1 | hw_frame_size: 1228800)
+[2025-11-19 14:54:08.219] [17339] [HailoRT] [info] [queue_elements.cpp:284] [create] Created (PushQEl8yolov11n/input_layer1 | timeout: 10s)
+[2025-11-19 14:54:08.219] [17339] [HailoRT] [info] [filter_elements.cpp:101] [create] Created (PreInferEl8yolov11n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3))
+[2025-11-19 14:54:08.219] [17339] [HailoRT] [info] [vstream.cpp:754] [InputVStreamImpl] Creating yolov11n/input_layer1...
+[2025-11-19 14:54:08.219] [17339] [HailoRT] [info] [vstream_builder.cpp:102] [create_inputs] Input pipeline 'yolov11n/input_layer1': (PreInferEl8yolov11n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3)) >> (PushQEl8yolov11n/input_layer1 | timeout: 10s) >> (HwWriteEl8yolov11n/input_layer1 | hw_frame_size: 1228800) >> HW
+[2025-11-19 14:54:08.219] [17339] [HailoRT] [info] [multi_io_elements.cpp:135] [create] Created (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640)
+[2025-11-19 14:54:08.219] [17339] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl3yolov11n/conv51_143 | hw_frame_size: 409600)
+[2025-11-19 14:54:08.219] [17339] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms3yolov11n/conv51_143 | timeout: 10s)
+[2025-11-19 14:54:08.219] [17339] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl12yolov11n/conv54_143 | hw_frame_size: 512000)
+[2025-11-19 14:54:08.219] [17339] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms12yolov11n/conv54_143 | timeout: 10s)
+[2025-11-19 14:54:08.219] [17339] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl15yolov11n/conv62_143 | hw_frame_size: 102400)
+[2025-11-19 14:54:08.219] [17339] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms15yolov11n/conv62_143 | timeout: 10s)
+[2025-11-19 14:54:08.219] [17339] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl13yolov11n/conv65_143 | hw_frame_size: 128000)
+[2025-11-19 14:54:08.219] [17339] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms13yolov11n/conv65_143 | timeout: 10s)
+[2025-11-19 14:54:08.219] [17339] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl1yolov11n/conv77_143 | hw_frame_size: 30720)
+[2025-11-19 14:54:08.220] [17339] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms1yolov11n/conv77_143 | timeout: 10s)
+[2025-11-19 14:54:08.220] [17339] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl0yolov11n/conv80_143 | hw_frame_size: 38400)
+[2025-11-19 14:54:08.220] [17339] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms0yolov11n/conv80_143 | timeout: 10s)
+[2025-11-19 14:54:08.220] [17339] [HailoRT] [info] [queue_elements.cpp:800] [create] Created (UserBufQEl_post_infer0yolov11n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-19 14:54:08.220] [17339] [HailoRT] [info] [vstream.cpp:1114] [OutputVStreamImpl] Creating yolov11n/yolov8_nms_postprocess...
+[2025-11-19 14:54:08.220] [17339] [HailoRT] [info] [vstream_builder.cpp:622] [create_output_post_process_nms] Output pipeline 'yolov11n/yolov8_nms_postprocess': HW >> (HwReadEl3yolov11n/conv51_143 | hw_frame_size: 409600) >> (PullQEl_nms3yolov11n/conv51_143) >> (HwReadEl12yolov11n/conv54_143 | hw_frame_size: 512000) >> (PullQEl_nms12yolov11n/conv54_143) >> (HwReadEl15yolov11n/conv62_143 | hw_frame_size: 102400) >> (PullQEl_nms15yolov11n/conv62_143) >> (HwReadEl13yolov11n/conv65_143 | hw_frame_size: 128000) >> (PullQEl_nms13yolov11n/conv65_143) >> (HwReadEl1yolov11n/conv77_143 | hw_frame_size: 30720) >> (PullQEl_nms1yolov11n/conv77_143) >> (HwReadEl0yolov11n/conv80_143 | hw_frame_size: 38400) >> (PullQEl_nms0yolov11n/conv80_143) >> (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640) >> (UserBufQEl_post_infer0yolov11n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-19 14:54:14.351] [17350] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:54:14.351] [17346] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:54:14.351] [17346] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:54:14.351] [17349] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:54:14.351] [17349] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:54:14.351] [17345] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:54:14.351] [17346] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms12yolov11n/conv54_143 was aborted!
+[2025-11-19 14:54:14.351] [17345] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:54:14.351] [17349] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms1yolov11n/conv77_143 was aborted!
+[2025-11-19 14:54:14.351] [17348] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:54:14.351] [17345] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms3yolov11n/conv51_143 was aborted!
+[2025-11-19 14:54:14.351] [17348] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:54:14.351] [17348] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms13yolov11n/conv65_143 was aborted!
+[2025-11-19 14:54:14.351] [17347] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:54:14.351] [17347] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:54:14.351] [17347] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms15yolov11n/conv62_143 was aborted!
+[2025-11-19 14:54:14.351] [17350] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:54:14.351] [17350] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms0yolov11n/conv80_143 was aborted!
+[2025-11-19 14:54:14.351] [17351] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element UserBufQEl_post_infer0yolov11n/yolov8_nms_postprocess is not running anymore, exiting..
+[2025-11-19 14:54:14.351] [17339] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element UserBufQEl_post_infer0yolov11n/yolov8_nms_postprocess has 0 frames in his Queue on destruction
+[2025-11-19 14:54:14.351] [17350] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms0yolov11n/conv80_143 is not running anymore, exiting..
+[2025-11-19 14:54:14.351] [17339] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms0yolov11n/conv80_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:54:14.351] [17349] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms1yolov11n/conv77_143 is not running anymore, exiting..
+[2025-11-19 14:54:14.351] [17339] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms1yolov11n/conv77_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:54:14.351] [17348] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms13yolov11n/conv65_143 is not running anymore, exiting..
+[2025-11-19 14:54:14.352] [17339] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms13yolov11n/conv65_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:54:14.352] [17347] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms15yolov11n/conv62_143 is not running anymore, exiting..
+[2025-11-19 14:54:14.352] [17339] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms15yolov11n/conv62_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:54:14.352] [17346] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms12yolov11n/conv54_143 is not running anymore, exiting..
+[2025-11-19 14:54:14.352] [17339] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms12yolov11n/conv54_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:54:14.352] [17345] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms3yolov11n/conv51_143 is not running anymore, exiting..
+[2025-11-19 14:54:14.352] [17339] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms3yolov11n/conv51_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:54:14.352] [17344] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PushQEl8yolov11n/input_layer1 is not running anymore, exiting..
+[2025-11-19 14:54:14.352] [17339] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PushQEl8yolov11n/input_layer1 has 0 frames in his Queue on destruction
+[2025-11-19 14:54:14.353] [17339] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.456089 ms
+[2025-11-19 14:54:14.353] [17339] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.466126 ms
+[2025-11-19 14:58:32.466] [17573] [HailoRT] [info] [vdevice.cpp:535] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: NONE, multi_process_service: false
+[2025-11-19 14:58:32.479] [17573] [HailoRT] [info] [device.cpp:51] [Device] OS Version: Linux 6.8.0-87-generic #88~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Oct 14 14:03:14 UTC 2 x86_64
+[2025-11-19 14:58:32.479] [17573] [HailoRT] [info] [control.cpp:113] [control__parse_identify_results] firmware_version is: 4.23.0
+[2025-11-19 14:58:32.479] [17573] [HailoRT] [info] [vdevice.cpp:682] [create] VDevice Infos: 0000:04:00.0
+[2025-11-19 14:58:32.485] [17573] [HailoRT] [info] [internal_buffer_manager.cpp:77] [print_execution_results] Planned internal buffer memory: CMA=0 CMA-Desc=327680 Pinned=1180160. memory to edge layer usage factor is 1
+[2025-11-19 14:58:32.485] [17573] [HailoRT] [info] [internal_buffer_manager.cpp:86] [print_execution_results] Default Internal buffer planner executed successfully
+[2025-11-19 14:58:32.510] [17573] [HailoRT] [info] [device_internal.cpp:57] [configure] Configuring HEF took 30.71205 milliseconds
+[2025-11-19 14:58:32.510] [17573] [HailoRT] [info] [vdevice.cpp:780] [configure] Configuring HEF on VDevice took 31.0838 milliseconds
+[2025-11-19 14:58:32.512] [17573] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov11n took 0.416463 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-19 14:58:32.512] [17573] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov11n took 0.428407 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-19 14:58:32.512] [17573] [HailoRT] [info] [edge_elements.cpp:52] [create] Created (HwWriteEl8yolov11n/input_layer1 | hw_frame_size: 1228800)
+[2025-11-19 14:58:32.512] [17573] [HailoRT] [info] [queue_elements.cpp:284] [create] Created (PushQEl8yolov11n/input_layer1 | timeout: 10s)
+[2025-11-19 14:58:32.512] [17573] [HailoRT] [info] [filter_elements.cpp:101] [create] Created (PreInferEl8yolov11n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3))
+[2025-11-19 14:58:32.512] [17573] [HailoRT] [info] [vstream.cpp:754] [InputVStreamImpl] Creating yolov11n/input_layer1...
+[2025-11-19 14:58:32.512] [17573] [HailoRT] [info] [vstream_builder.cpp:102] [create_inputs] Input pipeline 'yolov11n/input_layer1': (PreInferEl8yolov11n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3)) >> (PushQEl8yolov11n/input_layer1 | timeout: 10s) >> (HwWriteEl8yolov11n/input_layer1 | hw_frame_size: 1228800) >> HW
+[2025-11-19 14:58:32.513] [17573] [HailoRT] [info] [multi_io_elements.cpp:135] [create] Created (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640)
+[2025-11-19 14:58:32.513] [17573] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl3yolov11n/conv51_143 | hw_frame_size: 409600)
+[2025-11-19 14:58:32.513] [17573] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms3yolov11n/conv51_143 | timeout: 10s)
+[2025-11-19 14:58:32.513] [17573] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl12yolov11n/conv54_143 | hw_frame_size: 512000)
+[2025-11-19 14:58:32.513] [17573] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms12yolov11n/conv54_143 | timeout: 10s)
+[2025-11-19 14:58:32.513] [17573] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl15yolov11n/conv62_143 | hw_frame_size: 102400)
+[2025-11-19 14:58:32.513] [17573] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms15yolov11n/conv62_143 | timeout: 10s)
+[2025-11-19 14:58:32.513] [17573] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl13yolov11n/conv65_143 | hw_frame_size: 128000)
+[2025-11-19 14:58:32.513] [17573] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms13yolov11n/conv65_143 | timeout: 10s)
+[2025-11-19 14:58:32.513] [17573] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl1yolov11n/conv77_143 | hw_frame_size: 30720)
+[2025-11-19 14:58:32.513] [17573] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms1yolov11n/conv77_143 | timeout: 10s)
+[2025-11-19 14:58:32.513] [17573] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl0yolov11n/conv80_143 | hw_frame_size: 38400)
+[2025-11-19 14:58:32.513] [17573] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms0yolov11n/conv80_143 | timeout: 10s)
+[2025-11-19 14:58:32.513] [17573] [HailoRT] [info] [queue_elements.cpp:800] [create] Created (UserBufQEl_post_infer0yolov11n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-19 14:58:32.513] [17573] [HailoRT] [info] [vstream.cpp:1114] [OutputVStreamImpl] Creating yolov11n/yolov8_nms_postprocess...
+[2025-11-19 14:58:32.513] [17573] [HailoRT] [info] [vstream_builder.cpp:622] [create_output_post_process_nms] Output pipeline 'yolov11n/yolov8_nms_postprocess': HW >> (HwReadEl3yolov11n/conv51_143 | hw_frame_size: 409600) >> (PullQEl_nms3yolov11n/conv51_143) >> (HwReadEl12yolov11n/conv54_143 | hw_frame_size: 512000) >> (PullQEl_nms12yolov11n/conv54_143) >> (HwReadEl15yolov11n/conv62_143 | hw_frame_size: 102400) >> (PullQEl_nms15yolov11n/conv62_143) >> (HwReadEl13yolov11n/conv65_143 | hw_frame_size: 128000) >> (PullQEl_nms13yolov11n/conv65_143) >> (HwReadEl1yolov11n/conv77_143 | hw_frame_size: 30720) >> (PullQEl_nms1yolov11n/conv77_143) >> (HwReadEl0yolov11n/conv80_143 | hw_frame_size: 38400) >> (PullQEl_nms0yolov11n/conv80_143) >> (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640) >> (UserBufQEl_post_infer0yolov11n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-19 14:58:38.540] [17579] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:58:38.540] [17583] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:58:38.540] [17583] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:58:38.540] [17582] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:58:38.540] [17583] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms1yolov11n/conv77_143 was aborted!
+[2025-11-19 14:58:38.540] [17579] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:58:38.540] [17582] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:58:38.540] [17581] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:58:38.540] [17579] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms3yolov11n/conv51_143 was aborted!
+[2025-11-19 14:58:38.540] [17580] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:58:38.540] [17580] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:58:38.540] [17582] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms13yolov11n/conv65_143 was aborted!
+[2025-11-19 14:58:38.540] [17584] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:58:38.540] [17584] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:58:38.540] [17581] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:58:38.540] [17584] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms0yolov11n/conv80_143 was aborted!
+[2025-11-19 14:58:38.540] [17580] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms12yolov11n/conv54_143 was aborted!
+[2025-11-19 14:58:38.540] [17581] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms15yolov11n/conv62_143 was aborted!
+[2025-11-19 14:58:38.540] [17585] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element UserBufQEl_post_infer0yolov11n/yolov8_nms_postprocess is not running anymore, exiting..
+[2025-11-19 14:58:38.540] [17848] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element UserBufQEl_post_infer0yolov11n/yolov8_nms_postprocess has 0 frames in his Queue on destruction
+[2025-11-19 14:58:38.540] [17584] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms0yolov11n/conv80_143 is not running anymore, exiting..
+[2025-11-19 14:58:38.540] [17848] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms0yolov11n/conv80_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:58:38.540] [17583] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms1yolov11n/conv77_143 is not running anymore, exiting..
+[2025-11-19 14:58:38.540] [17848] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms1yolov11n/conv77_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:58:38.540] [17582] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms13yolov11n/conv65_143 is not running anymore, exiting..
+[2025-11-19 14:58:38.540] [17848] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms13yolov11n/conv65_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:58:38.540] [17581] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms15yolov11n/conv62_143 is not running anymore, exiting..
+[2025-11-19 14:58:38.540] [17848] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms15yolov11n/conv62_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:58:38.540] [17580] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms12yolov11n/conv54_143 is not running anymore, exiting..
+[2025-11-19 14:58:38.540] [17848] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms12yolov11n/conv54_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:58:38.540] [17579] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms3yolov11n/conv51_143 is not running anymore, exiting..
+[2025-11-19 14:58:38.540] [17848] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms3yolov11n/conv51_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:58:38.541] [17578] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PushQEl8yolov11n/input_layer1 is not running anymore, exiting..
+[2025-11-19 14:58:38.541] [17848] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PushQEl8yolov11n/input_layer1 has 0 frames in his Queue on destruction
+[2025-11-19 14:58:38.541] [17848] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.457102 ms
+[2025-11-19 14:58:38.541] [17848] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.473267 ms
+[2025-11-19 14:58:51.221] [17874] [HailoRT] [info] [vdevice.cpp:535] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: NONE, multi_process_service: false
+[2025-11-19 14:58:51.234] [17874] [HailoRT] [info] [device.cpp:51] [Device] OS Version: Linux 6.8.0-87-generic #88~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Oct 14 14:03:14 UTC 2 x86_64
+[2025-11-19 14:58:51.234] [17874] [HailoRT] [info] [control.cpp:113] [control__parse_identify_results] firmware_version is: 4.23.0
+[2025-11-19 14:58:51.234] [17874] [HailoRT] [info] [vdevice.cpp:682] [create] VDevice Infos: 0000:04:00.0
+[2025-11-19 14:58:51.240] [17874] [HailoRT] [info] [internal_buffer_manager.cpp:77] [print_execution_results] Planned internal buffer memory: CMA=0 CMA-Desc=327680 Pinned=1180160. memory to edge layer usage factor is 1
+[2025-11-19 14:58:51.240] [17874] [HailoRT] [info] [internal_buffer_manager.cpp:86] [print_execution_results] Default Internal buffer planner executed successfully
+[2025-11-19 14:58:51.268] [17874] [HailoRT] [info] [device_internal.cpp:57] [configure] Configuring HEF took 34.295039 milliseconds
+[2025-11-19 14:58:51.269] [17874] [HailoRT] [info] [vdevice.cpp:780] [configure] Configuring HEF on VDevice took 34.617658 milliseconds
+[2025-11-19 14:58:51.271] [17874] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov11n took 0.417518 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-19 14:58:51.271] [17874] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov11n took 0.427391 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-19 14:58:51.271] [17874] [HailoRT] [info] [edge_elements.cpp:52] [create] Created (HwWriteEl8yolov11n/input_layer1 | hw_frame_size: 1228800)
+[2025-11-19 14:58:51.271] [17874] [HailoRT] [info] [queue_elements.cpp:284] [create] Created (PushQEl8yolov11n/input_layer1 | timeout: 10s)
+[2025-11-19 14:58:51.271] [17874] [HailoRT] [info] [filter_elements.cpp:101] [create] Created (PreInferEl8yolov11n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3))
+[2025-11-19 14:58:51.271] [17874] [HailoRT] [info] [vstream.cpp:754] [InputVStreamImpl] Creating yolov11n/input_layer1...
+[2025-11-19 14:58:51.271] [17874] [HailoRT] [info] [vstream_builder.cpp:102] [create_inputs] Input pipeline 'yolov11n/input_layer1': (PreInferEl8yolov11n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3)) >> (PushQEl8yolov11n/input_layer1 | timeout: 10s) >> (HwWriteEl8yolov11n/input_layer1 | hw_frame_size: 1228800) >> HW
+[2025-11-19 14:58:51.271] [17874] [HailoRT] [info] [multi_io_elements.cpp:135] [create] Created (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640)
+[2025-11-19 14:58:51.271] [17874] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl3yolov11n/conv51_143 | hw_frame_size: 409600)
+[2025-11-19 14:58:51.271] [17874] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms3yolov11n/conv51_143 | timeout: 10s)
+[2025-11-19 14:58:51.271] [17874] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl12yolov11n/conv54_143 | hw_frame_size: 512000)
+[2025-11-19 14:58:51.271] [17874] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms12yolov11n/conv54_143 | timeout: 10s)
+[2025-11-19 14:58:51.271] [17874] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl15yolov11n/conv62_143 | hw_frame_size: 102400)
+[2025-11-19 14:58:51.271] [17874] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms15yolov11n/conv62_143 | timeout: 10s)
+[2025-11-19 14:58:51.271] [17874] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl13yolov11n/conv65_143 | hw_frame_size: 128000)
+[2025-11-19 14:58:51.272] [17874] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms13yolov11n/conv65_143 | timeout: 10s)
+[2025-11-19 14:58:51.272] [17874] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl1yolov11n/conv77_143 | hw_frame_size: 30720)
+[2025-11-19 14:58:51.272] [17874] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms1yolov11n/conv77_143 | timeout: 10s)
+[2025-11-19 14:58:51.272] [17874] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl0yolov11n/conv80_143 | hw_frame_size: 38400)
+[2025-11-19 14:58:51.272] [17874] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms0yolov11n/conv80_143 | timeout: 10s)
+[2025-11-19 14:58:51.272] [17874] [HailoRT] [info] [queue_elements.cpp:800] [create] Created (UserBufQEl_post_infer0yolov11n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-19 14:58:51.272] [17874] [HailoRT] [info] [vstream.cpp:1114] [OutputVStreamImpl] Creating yolov11n/yolov8_nms_postprocess...
+[2025-11-19 14:58:51.272] [17874] [HailoRT] [info] [vstream_builder.cpp:622] [create_output_post_process_nms] Output pipeline 'yolov11n/yolov8_nms_postprocess': HW >> (HwReadEl3yolov11n/conv51_143 | hw_frame_size: 409600) >> (PullQEl_nms3yolov11n/conv51_143) >> (HwReadEl12yolov11n/conv54_143 | hw_frame_size: 512000) >> (PullQEl_nms12yolov11n/conv54_143) >> (HwReadEl15yolov11n/conv62_143 | hw_frame_size: 102400) >> (PullQEl_nms15yolov11n/conv62_143) >> (HwReadEl13yolov11n/conv65_143 | hw_frame_size: 128000) >> (PullQEl_nms13yolov11n/conv65_143) >> (HwReadEl1yolov11n/conv77_143 | hw_frame_size: 30720) >> (PullQEl_nms1yolov11n/conv77_143) >> (HwReadEl0yolov11n/conv80_143 | hw_frame_size: 38400) >> (PullQEl_nms0yolov11n/conv80_143) >> (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640) >> (UserBufQEl_post_infer0yolov11n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-19 14:59:08.636] [17880] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:59:08.636] [17885] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:59:08.636] [17885] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:59:08.636] [17881] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:59:08.636] [17881] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:59:08.636] [17883] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:59:08.636] [17883] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:59:08.636] [17882] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:59:08.636] [17882] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:59:08.636] [17883] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms13yolov11n/conv65_143 was aborted!
+[2025-11-19 14:59:08.636] [17882] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms15yolov11n/conv62_143 was aborted!
+[2025-11-19 14:59:08.636] [17885] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms0yolov11n/conv80_143 was aborted!
+[2025-11-19 14:59:08.636] [17880] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:59:08.636] [17881] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms12yolov11n/conv54_143 was aborted!
+[2025-11-19 14:59:08.636] [17880] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms3yolov11n/conv51_143 was aborted!
+[2025-11-19 14:59:08.636] [17884] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 14:59:08.636] [17884] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 14:59:08.636] [17884] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms1yolov11n/conv77_143 was aborted!
+[2025-11-19 14:59:08.636] [17886] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element UserBufQEl_post_infer0yolov11n/yolov8_nms_postprocess is not running anymore, exiting..
+[2025-11-19 14:59:08.636] [19869] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element UserBufQEl_post_infer0yolov11n/yolov8_nms_postprocess has 0 frames in his Queue on destruction
+[2025-11-19 14:59:08.636] [17885] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms0yolov11n/conv80_143 is not running anymore, exiting..
+[2025-11-19 14:59:08.636] [19869] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms0yolov11n/conv80_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:59:08.636] [17884] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms1yolov11n/conv77_143 is not running anymore, exiting..
+[2025-11-19 14:59:08.636] [19869] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms1yolov11n/conv77_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:59:08.636] [17883] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms13yolov11n/conv65_143 is not running anymore, exiting..
+[2025-11-19 14:59:08.636] [19869] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms13yolov11n/conv65_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:59:08.636] [17882] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms15yolov11n/conv62_143 is not running anymore, exiting..
+[2025-11-19 14:59:08.636] [19869] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms15yolov11n/conv62_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:59:08.636] [17881] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms12yolov11n/conv54_143 is not running anymore, exiting..
+[2025-11-19 14:59:08.637] [19869] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms12yolov11n/conv54_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:59:08.637] [17880] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms3yolov11n/conv51_143 is not running anymore, exiting..
+[2025-11-19 14:59:08.637] [19869] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms3yolov11n/conv51_143 has 0 frames in his Queue on destruction
+[2025-11-19 14:59:08.637] [17879] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PushQEl8yolov11n/input_layer1 is not running anymore, exiting..
+[2025-11-19 14:59:08.637] [19869] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PushQEl8yolov11n/input_layer1 has 0 frames in his Queue on destruction
+[2025-11-19 14:59:08.637] [19869] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.415234 ms
+[2025-11-19 14:59:08.637] [19869] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.422807 ms
+[2025-11-19 14:59:48.979] [19904] [HailoRT] [info] [vdevice.cpp:535] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: NONE, multi_process_service: false
+[2025-11-19 14:59:48.992] [19904] [HailoRT] [info] [device.cpp:51] [Device] OS Version: Linux 6.8.0-87-generic #88~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Oct 14 14:03:14 UTC 2 x86_64
+[2025-11-19 14:59:48.992] [19904] [HailoRT] [info] [control.cpp:113] [control__parse_identify_results] firmware_version is: 4.23.0
+[2025-11-19 14:59:48.992] [19904] [HailoRT] [info] [vdevice.cpp:682] [create] VDevice Infos: 0000:04:00.0
+[2025-11-19 14:59:48.997] [19904] [HailoRT] [info] [internal_buffer_manager.cpp:75] [print_execution_results] Default Internal buffer planner failed to meet requirements
+[2025-11-19 14:59:48.997] [19904] [HailoRT] [info] [internal_buffer_manager.cpp:86] [print_execution_results] Default Internal buffer planner executed successfully
+[2025-11-19 14:59:49.014] [19904] [HailoRT] [info] [device_internal.cpp:57] [configure] Configuring HEF took 21.905301 milliseconds
+[2025-11-19 14:59:49.014] [19904] [HailoRT] [info] [vdevice.cpp:780] [configure] Configuring HEF on VDevice took 22.233604 milliseconds
+[2025-11-19 14:59:49.015] [19904] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov8n took 0.38456 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-19 14:59:49.015] [19904] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov8n took 0.40117 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [edge_elements.cpp:52] [create] Created (HwWriteEl3yolov8n/input_layer1 | hw_frame_size: 1228800)
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [queue_elements.cpp:284] [create] Created (PushQEl3yolov8n/input_layer1 | timeout: 10s)
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [filter_elements.cpp:101] [create] Created (PreInferEl3yolov8n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3))
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [vstream.cpp:754] [InputVStreamImpl] Creating yolov8n/input_layer1...
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [vstream_builder.cpp:102] [create_inputs] Input pipeline 'yolov8n/input_layer1': (PreInferEl3yolov8n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3)) >> (PushQEl3yolov8n/input_layer1 | timeout: 10s) >> (HwWriteEl3yolov8n/input_layer1 | hw_frame_size: 1228800) >> HW
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [multi_io_elements.cpp:135] [create] Created (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640)
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl1yolov8n/conv41_97 | hw_frame_size: 409600)
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms1yolov8n/conv41_97 | timeout: 10s)
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl0yolov8n/conv42_97 | hw_frame_size: 512000)
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms0yolov8n/conv42_97 | timeout: 10s)
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl4yolov8n/conv52_97 | hw_frame_size: 102400)
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms4yolov8n/conv52_97 | timeout: 10s)
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl2yolov8n/conv53_97 | hw_frame_size: 128000)
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms2yolov8n/conv53_97 | timeout: 10s)
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl6yolov8n/conv62_97 | hw_frame_size: 30720)
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms6yolov8n/conv62_97 | timeout: 10s)
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl5yolov8n/conv63_97 | hw_frame_size: 38400)
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms5yolov8n/conv63_97 | timeout: 10s)
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [queue_elements.cpp:800] [create] Created (UserBufQEl_post_infer0yolov8n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [vstream.cpp:1114] [OutputVStreamImpl] Creating yolov8n/yolov8_nms_postprocess...
+[2025-11-19 14:59:49.016] [19904] [HailoRT] [info] [vstream_builder.cpp:622] [create_output_post_process_nms] Output pipeline 'yolov8n/yolov8_nms_postprocess': HW >> (HwReadEl1yolov8n/conv41_97 | hw_frame_size: 409600) >> (PullQEl_nms1yolov8n/conv41_97) >> (HwReadEl0yolov8n/conv42_97 | hw_frame_size: 512000) >> (PullQEl_nms0yolov8n/conv42_97) >> (HwReadEl4yolov8n/conv52_97 | hw_frame_size: 102400) >> (PullQEl_nms4yolov8n/conv52_97) >> (HwReadEl2yolov8n/conv53_97 | hw_frame_size: 128000) >> (PullQEl_nms2yolov8n/conv53_97) >> (HwReadEl6yolov8n/conv62_97 | hw_frame_size: 30720) >> (PullQEl_nms6yolov8n/conv62_97) >> (HwReadEl5yolov8n/conv63_97 | hw_frame_size: 38400) >> (PullQEl_nms5yolov8n/conv63_97) >> (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640) >> (UserBufQEl_post_infer0yolov8n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-19 15:25:58.440] [196925] [HailoRT] [info] [vdevice.cpp:535] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: NONE, multi_process_service: false
+[2025-11-19 15:25:58.453] [196925] [HailoRT] [info] [device.cpp:51] [Device] OS Version: Linux 6.8.0-87-generic #88~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Oct 14 14:03:14 UTC 2 x86_64
+[2025-11-19 15:25:58.453] [196925] [HailoRT] [info] [control.cpp:113] [control__parse_identify_results] firmware_version is: 4.23.0
+[2025-11-19 15:25:58.453] [196925] [HailoRT] [info] [vdevice.cpp:682] [create] VDevice Infos: 0000:04:00.0
+[2025-11-19 15:25:58.458] [196925] [HailoRT] [info] [internal_buffer_manager.cpp:75] [print_execution_results] Default Internal buffer planner failed to meet requirements
+[2025-11-19 15:25:58.458] [196925] [HailoRT] [info] [internal_buffer_manager.cpp:86] [print_execution_results] Default Internal buffer planner executed successfully
+[2025-11-19 15:25:58.474] [196925] [HailoRT] [info] [device_internal.cpp:57] [configure] Configuring HEF took 20.774392 milliseconds
+[2025-11-19 15:25:58.474] [196925] [HailoRT] [info] [vdevice.cpp:780] [configure] Configuring HEF on VDevice took 21.10902 milliseconds
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov8n took 0.432478 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov8n took 0.445318 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [edge_elements.cpp:52] [create] Created (HwWriteEl3yolov8n/input_layer1 | hw_frame_size: 1228800)
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [queue_elements.cpp:284] [create] Created (PushQEl3yolov8n/input_layer1 | timeout: 10s)
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [filter_elements.cpp:101] [create] Created (PreInferEl3yolov8n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3))
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [vstream.cpp:754] [InputVStreamImpl] Creating yolov8n/input_layer1...
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [vstream_builder.cpp:102] [create_inputs] Input pipeline 'yolov8n/input_layer1': (PreInferEl3yolov8n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3)) >> (PushQEl3yolov8n/input_layer1 | timeout: 10s) >> (HwWriteEl3yolov8n/input_layer1 | hw_frame_size: 1228800) >> HW
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [multi_io_elements.cpp:135] [create] Created (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640)
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl1yolov8n/conv41_97 | hw_frame_size: 409600)
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms1yolov8n/conv41_97 | timeout: 10s)
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl0yolov8n/conv42_97 | hw_frame_size: 512000)
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms0yolov8n/conv42_97 | timeout: 10s)
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl4yolov8n/conv52_97 | hw_frame_size: 102400)
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms4yolov8n/conv52_97 | timeout: 10s)
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl2yolov8n/conv53_97 | hw_frame_size: 128000)
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms2yolov8n/conv53_97 | timeout: 10s)
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl6yolov8n/conv62_97 | hw_frame_size: 30720)
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms6yolov8n/conv62_97 | timeout: 10s)
+[2025-11-19 15:25:58.476] [196925] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl5yolov8n/conv63_97 | hw_frame_size: 38400)
+[2025-11-19 15:25:58.477] [196925] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms5yolov8n/conv63_97 | timeout: 10s)
+[2025-11-19 15:25:58.477] [196925] [HailoRT] [info] [queue_elements.cpp:800] [create] Created (UserBufQEl_post_infer0yolov8n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-19 15:25:58.477] [196925] [HailoRT] [info] [vstream.cpp:1114] [OutputVStreamImpl] Creating yolov8n/yolov8_nms_postprocess...
+[2025-11-19 15:25:58.477] [196925] [HailoRT] [info] [vstream_builder.cpp:622] [create_output_post_process_nms] Output pipeline 'yolov8n/yolov8_nms_postprocess': HW >> (HwReadEl1yolov8n/conv41_97 | hw_frame_size: 409600) >> (PullQEl_nms1yolov8n/conv41_97) >> (HwReadEl0yolov8n/conv42_97 | hw_frame_size: 512000) >> (PullQEl_nms0yolov8n/conv42_97) >> (HwReadEl4yolov8n/conv52_97 | hw_frame_size: 102400) >> (PullQEl_nms4yolov8n/conv52_97) >> (HwReadEl2yolov8n/conv53_97 | hw_frame_size: 128000) >> (PullQEl_nms2yolov8n/conv53_97) >> (HwReadEl6yolov8n/conv62_97 | hw_frame_size: 30720) >> (PullQEl_nms6yolov8n/conv62_97) >> (HwReadEl5yolov8n/conv63_97 | hw_frame_size: 38400) >> (PullQEl_nms5yolov8n/conv63_97) >> (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640) >> (UserBufQEl_post_infer0yolov8n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-19 15:26:04.623] [196935] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:26:04.623] [196935] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:26:04.623] [196935] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms6yolov8n/conv62_97 was aborted!
+[2025-11-19 15:26:04.623] [196932] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:26:04.623] [196932] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:26:04.623] [196932] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms0yolov8n/conv42_97 was aborted!
+[2025-11-19 15:26:04.623] [196933] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:26:04.623] [196933] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:26:04.623] [196931] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:26:04.623] [196931] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:26:04.623] [196936] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:26:04.623] [196936] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:26:04.623] [196933] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms4yolov8n/conv52_97 was aborted!
+[2025-11-19 15:26:04.623] [196936] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms5yolov8n/conv63_97 was aborted!
+[2025-11-19 15:26:04.623] [196931] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms1yolov8n/conv41_97 was aborted!
+[2025-11-19 15:26:04.623] [196934] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:26:04.624] [196934] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:26:04.624] [196934] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms2yolov8n/conv53_97 was aborted!
+[2025-11-19 15:26:04.624] [196937] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element UserBufQEl_post_infer0yolov8n/yolov8_nms_postprocess is not running anymore, exiting..
+[2025-11-19 15:26:04.624] [196925] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element UserBufQEl_post_infer0yolov8n/yolov8_nms_postprocess has 0 frames in his Queue on destruction
+[2025-11-19 15:26:04.624] [196936] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms5yolov8n/conv63_97 is not running anymore, exiting..
+[2025-11-19 15:26:04.624] [196925] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms5yolov8n/conv63_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:26:04.624] [196935] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms6yolov8n/conv62_97 is not running anymore, exiting..
+[2025-11-19 15:26:04.624] [196925] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms6yolov8n/conv62_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:26:04.624] [196934] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms2yolov8n/conv53_97 is not running anymore, exiting..
+[2025-11-19 15:26:04.624] [196925] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms2yolov8n/conv53_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:26:04.624] [196933] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms4yolov8n/conv52_97 is not running anymore, exiting..
+[2025-11-19 15:26:04.624] [196925] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms4yolov8n/conv52_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:26:04.624] [196932] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms0yolov8n/conv42_97 is not running anymore, exiting..
+[2025-11-19 15:26:04.625] [196925] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms0yolov8n/conv42_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:26:04.625] [196931] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms1yolov8n/conv41_97 is not running anymore, exiting..
+[2025-11-19 15:26:04.625] [196925] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms1yolov8n/conv41_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:26:04.625] [196930] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PushQEl3yolov8n/input_layer1 is not running anymore, exiting..
+[2025-11-19 15:26:04.625] [196925] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PushQEl3yolov8n/input_layer1 has 0 frames in his Queue on destruction
+[2025-11-19 15:26:04.625] [196925] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.512554 ms
+[2025-11-19 15:26:04.625] [196925] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.522544 ms
+[2025-11-19 15:26:27.951] [197042] [HailoRT] [info] [vdevice.cpp:535] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: NONE, multi_process_service: false
+[2025-11-19 15:26:27.964] [197042] [HailoRT] [info] [device.cpp:51] [Device] OS Version: Linux 6.8.0-87-generic #88~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Oct 14 14:03:14 UTC 2 x86_64
+[2025-11-19 15:26:27.964] [197042] [HailoRT] [info] [control.cpp:113] [control__parse_identify_results] firmware_version is: 4.23.0
+[2025-11-19 15:26:27.964] [197042] [HailoRT] [info] [vdevice.cpp:682] [create] VDevice Infos: 0000:04:00.0
+[2025-11-19 15:26:27.970] [197042] [HailoRT] [info] [internal_buffer_manager.cpp:75] [print_execution_results] Default Internal buffer planner failed to meet requirements
+[2025-11-19 15:26:27.970] [197042] [HailoRT] [info] [internal_buffer_manager.cpp:86] [print_execution_results] Default Internal buffer planner executed successfully
+[2025-11-19 15:26:27.985] [197042] [HailoRT] [info] [device_internal.cpp:57] [configure] Configuring HEF took 20.137964 milliseconds
+[2025-11-19 15:26:27.985] [197042] [HailoRT] [info] [vdevice.cpp:780] [configure] Configuring HEF on VDevice took 20.462437 milliseconds
+[2025-11-19 15:26:27.986] [197042] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov8n took 0.410186 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-19 15:26:27.986] [197042] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov8n took 0.419458 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-19 15:26:27.986] [197042] [HailoRT] [info] [edge_elements.cpp:52] [create] Created (HwWriteEl3yolov8n/input_layer1 | hw_frame_size: 1228800)
+[2025-11-19 15:26:27.986] [197042] [HailoRT] [info] [queue_elements.cpp:284] [create] Created (PushQEl3yolov8n/input_layer1 | timeout: 10s)
+[2025-11-19 15:26:27.986] [197042] [HailoRT] [info] [filter_elements.cpp:101] [create] Created (PreInferEl3yolov8n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3))
+[2025-11-19 15:26:27.986] [197042] [HailoRT] [info] [vstream.cpp:754] [InputVStreamImpl] Creating yolov8n/input_layer1...
+[2025-11-19 15:26:27.986] [197042] [HailoRT] [info] [vstream_builder.cpp:102] [create_inputs] Input pipeline 'yolov8n/input_layer1': (PreInferEl3yolov8n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3)) >> (PushQEl3yolov8n/input_layer1 | timeout: 10s) >> (HwWriteEl3yolov8n/input_layer1 | hw_frame_size: 1228800) >> HW
+[2025-11-19 15:26:27.986] [197042] [HailoRT] [info] [multi_io_elements.cpp:135] [create] Created (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640)
+[2025-11-19 15:26:27.986] [197042] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl1yolov8n/conv41_97 | hw_frame_size: 409600)
+[2025-11-19 15:26:27.986] [197042] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms1yolov8n/conv41_97 | timeout: 10s)
+[2025-11-19 15:26:27.986] [197042] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl0yolov8n/conv42_97 | hw_frame_size: 512000)
+[2025-11-19 15:26:27.987] [197042] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms0yolov8n/conv42_97 | timeout: 10s)
+[2025-11-19 15:26:27.987] [197042] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl4yolov8n/conv52_97 | hw_frame_size: 102400)
+[2025-11-19 15:26:27.987] [197042] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms4yolov8n/conv52_97 | timeout: 10s)
+[2025-11-19 15:26:27.987] [197042] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl2yolov8n/conv53_97 | hw_frame_size: 128000)
+[2025-11-19 15:26:27.987] [197042] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms2yolov8n/conv53_97 | timeout: 10s)
+[2025-11-19 15:26:27.987] [197042] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl6yolov8n/conv62_97 | hw_frame_size: 30720)
+[2025-11-19 15:26:27.987] [197042] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms6yolov8n/conv62_97 | timeout: 10s)
+[2025-11-19 15:26:27.987] [197042] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl5yolov8n/conv63_97 | hw_frame_size: 38400)
+[2025-11-19 15:26:27.987] [197042] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms5yolov8n/conv63_97 | timeout: 10s)
+[2025-11-19 15:26:27.987] [197042] [HailoRT] [info] [queue_elements.cpp:800] [create] Created (UserBufQEl_post_infer0yolov8n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-19 15:26:27.987] [197042] [HailoRT] [info] [vstream.cpp:1114] [OutputVStreamImpl] Creating yolov8n/yolov8_nms_postprocess...
+[2025-11-19 15:26:27.987] [197042] [HailoRT] [info] [vstream_builder.cpp:622] [create_output_post_process_nms] Output pipeline 'yolov8n/yolov8_nms_postprocess': HW >> (HwReadEl1yolov8n/conv41_97 | hw_frame_size: 409600) >> (PullQEl_nms1yolov8n/conv41_97) >> (HwReadEl0yolov8n/conv42_97 | hw_frame_size: 512000) >> (PullQEl_nms0yolov8n/conv42_97) >> (HwReadEl4yolov8n/conv52_97 | hw_frame_size: 102400) >> (PullQEl_nms4yolov8n/conv52_97) >> (HwReadEl2yolov8n/conv53_97 | hw_frame_size: 128000) >> (PullQEl_nms2yolov8n/conv53_97) >> (HwReadEl6yolov8n/conv62_97 | hw_frame_size: 30720) >> (PullQEl_nms6yolov8n/conv62_97) >> (HwReadEl5yolov8n/conv63_97 | hw_frame_size: 38400) >> (PullQEl_nms5yolov8n/conv63_97) >> (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640) >> (UserBufQEl_post_infer0yolov8n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-19 15:26:38.511] [197050] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:26:38.511] [197050] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:26:38.511] [197048] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:26:38.512] [197048] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:26:38.511] [197049] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:26:38.512] [197048] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms1yolov8n/conv41_97 was aborted!
+[2025-11-19 15:26:38.512] [197049] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:26:38.511] [197053] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:26:38.512] [197053] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:26:38.511] [197052] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:26:38.512] [197053] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms5yolov8n/conv63_97 was aborted!
+[2025-11-19 15:26:38.512] [197052] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:26:38.511] [197051] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:26:38.512] [197052] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms6yolov8n/conv62_97 was aborted!
+[2025-11-19 15:26:38.512] [197051] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:26:38.512] [197049] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms0yolov8n/conv42_97 was aborted!
+[2025-11-19 15:26:38.512] [197050] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms4yolov8n/conv52_97 was aborted!
+[2025-11-19 15:26:38.512] [197051] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms2yolov8n/conv53_97 was aborted!
+[2025-11-19 15:26:38.512] [197054] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element UserBufQEl_post_infer0yolov8n/yolov8_nms_postprocess is not running anymore, exiting..
+[2025-11-19 15:26:38.512] [197905] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element UserBufQEl_post_infer0yolov8n/yolov8_nms_postprocess has 0 frames in his Queue on destruction
+[2025-11-19 15:26:38.512] [197053] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms5yolov8n/conv63_97 is not running anymore, exiting..
+[2025-11-19 15:26:38.512] [197905] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms5yolov8n/conv63_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:26:38.512] [197052] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms6yolov8n/conv62_97 is not running anymore, exiting..
+[2025-11-19 15:26:38.512] [197905] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms6yolov8n/conv62_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:26:38.512] [197051] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms2yolov8n/conv53_97 is not running anymore, exiting..
+[2025-11-19 15:26:38.512] [197905] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms2yolov8n/conv53_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:26:38.512] [197050] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms4yolov8n/conv52_97 is not running anymore, exiting..
+[2025-11-19 15:26:38.512] [197905] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms4yolov8n/conv52_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:26:38.512] [197049] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms0yolov8n/conv42_97 is not running anymore, exiting..
+[2025-11-19 15:26:38.512] [197905] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms0yolov8n/conv42_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:26:38.512] [197048] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms1yolov8n/conv41_97 is not running anymore, exiting..
+[2025-11-19 15:26:38.512] [197905] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms1yolov8n/conv41_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:26:38.512] [197047] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PushQEl3yolov8n/input_layer1 is not running anymore, exiting..
+[2025-11-19 15:26:38.512] [197905] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PushQEl3yolov8n/input_layer1 has 0 frames in his Queue on destruction
+[2025-11-19 15:26:38.512] [197905] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.398176 ms
+[2025-11-19 15:26:38.512] [197905] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.405064 ms
+[2025-11-19 15:26:47.276] [197922] [HailoRT] [info] [vdevice.cpp:535] [create] Creating vdevice with params: device_count: 1, scheduling_algorithm: NONE, multi_process_service: false
+[2025-11-19 15:26:47.289] [197922] [HailoRT] [info] [device.cpp:51] [Device] OS Version: Linux 6.8.0-87-generic #88~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Oct 14 14:03:14 UTC 2 x86_64
+[2025-11-19 15:26:47.289] [197922] [HailoRT] [info] [control.cpp:113] [control__parse_identify_results] firmware_version is: 4.23.0
+[2025-11-19 15:26:47.289] [197922] [HailoRT] [info] [vdevice.cpp:682] [create] VDevice Infos: 0000:04:00.0
+[2025-11-19 15:26:47.295] [197922] [HailoRT] [info] [internal_buffer_manager.cpp:75] [print_execution_results] Default Internal buffer planner failed to meet requirements
+[2025-11-19 15:26:47.295] [197922] [HailoRT] [info] [internal_buffer_manager.cpp:86] [print_execution_results] Default Internal buffer planner executed successfully
+[2025-11-19 15:26:47.311] [197922] [HailoRT] [info] [device_internal.cpp:57] [configure] Configuring HEF took 21.493716 milliseconds
+[2025-11-19 15:26:47.311] [197922] [HailoRT] [info] [vdevice.cpp:780] [configure] Configuring HEF on VDevice took 21.821551 milliseconds
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov8n took 0.39745 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [core_op.cpp:156] [activate] Activating yolov8n took 0.4074 milliseconds. Note that the function is asynchronous and thus the network is not fully activated yet.
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [edge_elements.cpp:52] [create] Created (HwWriteEl3yolov8n/input_layer1 | hw_frame_size: 1228800)
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [queue_elements.cpp:284] [create] Created (PushQEl3yolov8n/input_layer1 | timeout: 10s)
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [filter_elements.cpp:101] [create] Created (PreInferEl3yolov8n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3))
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [vstream.cpp:754] [InputVStreamImpl] Creating yolov8n/input_layer1...
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [vstream_builder.cpp:102] [create_inputs] Input pipeline 'yolov8n/input_layer1': (PreInferEl3yolov8n/input_layer1 | Reorder - src_order: NHWC, src_shape: (640, 640, 3), dst_order: NHCW, dst_shape: (640, 640, 3)) >> (PushQEl3yolov8n/input_layer1 | timeout: 10s) >> (HwWriteEl3yolov8n/input_layer1 | hw_frame_size: 1228800) >> HW
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [multi_io_elements.cpp:135] [create] Created (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640)
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl1yolov8n/conv41_97 | hw_frame_size: 409600)
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms1yolov8n/conv41_97 | timeout: 10s)
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl0yolov8n/conv42_97 | hw_frame_size: 512000)
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms0yolov8n/conv42_97 | timeout: 10s)
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl4yolov8n/conv52_97 | hw_frame_size: 102400)
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms4yolov8n/conv52_97 | timeout: 10s)
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl2yolov8n/conv53_97 | hw_frame_size: 128000)
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms2yolov8n/conv53_97 | timeout: 10s)
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl6yolov8n/conv62_97 | hw_frame_size: 30720)
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms6yolov8n/conv62_97 | timeout: 10s)
+[2025-11-19 15:26:47.313] [197922] [HailoRT] [info] [edge_elements.cpp:287] [create] Created (HwReadEl5yolov8n/conv63_97 | hw_frame_size: 38400)
+[2025-11-19 15:26:47.314] [197922] [HailoRT] [info] [queue_elements.cpp:657] [create] Created (PullQEl_nms5yolov8n/conv63_97 | timeout: 10s)
+[2025-11-19 15:26:47.314] [197922] [HailoRT] [info] [queue_elements.cpp:800] [create] Created (UserBufQEl_post_infer0yolov8n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-19 15:26:47.314] [197922] [HailoRT] [info] [vstream.cpp:1114] [OutputVStreamImpl] Creating yolov8n/yolov8_nms_postprocess...
+[2025-11-19 15:26:47.314] [197922] [HailoRT] [info] [vstream_builder.cpp:622] [create_output_post_process_nms] Output pipeline 'yolov8n/yolov8_nms_postprocess': HW >> (HwReadEl1yolov8n/conv41_97 | hw_frame_size: 409600) >> (PullQEl_nms1yolov8n/conv41_97) >> (HwReadEl0yolov8n/conv42_97 | hw_frame_size: 512000) >> (PullQEl_nms0yolov8n/conv42_97) >> (HwReadEl4yolov8n/conv52_97 | hw_frame_size: 102400) >> (PullQEl_nms4yolov8n/conv52_97) >> (HwReadEl2yolov8n/conv53_97 | hw_frame_size: 128000) >> (PullQEl_nms2yolov8n/conv53_97) >> (HwReadEl6yolov8n/conv62_97 | hw_frame_size: 30720) >> (PullQEl_nms6yolov8n/conv62_97) >> (HwReadEl5yolov8n/conv63_97 | hw_frame_size: 38400) >> (PullQEl_nms5yolov8n/conv63_97) >> (NmsPPMuxEl0YOLOV8-Post-Process | Op YOLOV8, Name: YOLOV8-Post-Process, Score threshold: 0.200, IoU threshold: 0.70, Classes: 80, Max bboxes per class: 100, Image height: 640, Image width: 640) >> (UserBufQEl_post_infer0yolov8n/yolov8_nms_postprocess | timeout: 10s)
+[2025-11-19 15:27:06.908] [197929] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:27:06.908] [197933] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:27:06.908] [197933] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:27:06.908] [197928] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:27:06.908] [197931] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:27:06.908] [197933] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms5yolov8n/conv63_97 was aborted!
+[2025-11-19 15:27:06.908] [197931] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:27:06.908] [197930] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:27:06.908] [197930] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:27:06.908] [197931] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms2yolov8n/conv53_97 was aborted!
+[2025-11-19 15:27:06.908] [197930] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms4yolov8n/conv52_97 was aborted!
+[2025-11-19 15:27:06.908] [197932] [HailoRT] [info] [vdevice_native_stream.cpp:331] [read_impl] Failed read from stream HAILO_STREAM_ABORT(63) (device: 0000:04:00.0)
+[2025-11-19 15:27:06.908] [197932] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:27:06.908] [197932] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms6yolov8n/conv62_97 was aborted!
+[2025-11-19 15:27:06.908] [197928] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:27:06.908] [197929] [HailoRT] [info] [edge_elements.cpp:396] [run_pull] Reading from stream was aborted!
+[2025-11-19 15:27:06.908] [197929] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms0yolov8n/conv42_97 was aborted!
+[2025-11-19 15:27:06.908] [197928] [HailoRT] [info] [queue_elements.cpp:738] [run_in_thread] run_pull of queue element PullQEl_nms1yolov8n/conv41_97 was aborted!
+[2025-11-19 15:27:06.908] [197934] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element UserBufQEl_post_infer0yolov8n/yolov8_nms_postprocess is not running anymore, exiting..
+[2025-11-19 15:27:06.908] [200235] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element UserBufQEl_post_infer0yolov8n/yolov8_nms_postprocess has 0 frames in his Queue on destruction
+[2025-11-19 15:27:06.908] [197933] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms5yolov8n/conv63_97 is not running anymore, exiting..
+[2025-11-19 15:27:06.908] [200235] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms5yolov8n/conv63_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:27:06.909] [197932] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms6yolov8n/conv62_97 is not running anymore, exiting..
+[2025-11-19 15:27:06.909] [200235] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms6yolov8n/conv62_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:27:06.909] [197931] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms2yolov8n/conv53_97 is not running anymore, exiting..
+[2025-11-19 15:27:06.909] [200235] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms2yolov8n/conv53_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:27:06.909] [197930] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms4yolov8n/conv52_97 is not running anymore, exiting..
+[2025-11-19 15:27:06.909] [200235] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms4yolov8n/conv52_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:27:06.909] [197929] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms0yolov8n/conv42_97 is not running anymore, exiting..
+[2025-11-19 15:27:06.909] [200235] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms0yolov8n/conv42_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:27:06.909] [197928] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PullQEl_nms1yolov8n/conv41_97 is not running anymore, exiting..
+[2025-11-19 15:27:06.909] [200235] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PullQEl_nms1yolov8n/conv41_97 has 0 frames in his Queue on destruction
+[2025-11-19 15:27:06.909] [197927] [HailoRT] [info] [queue_elements.cpp:68] [operator()] Thread in element PushQEl3yolov8n/input_layer1 is not running anymore, exiting..
+[2025-11-19 15:27:06.909] [200235] [HailoRT] [info] [queue_elements.cpp:46] [~BaseQueueElement] Queue element PushQEl3yolov8n/input_layer1 has 0 frames in his Queue on destruction
+[2025-11-19 15:27:06.909] [200235] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.38667 ms
+[2025-11-19 15:27:06.909] [200235] [HailoRT] [info] [core_op.cpp:186] [deactivate] Deactivating took 0.393721 ms
