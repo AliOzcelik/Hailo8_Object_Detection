@@ -1,9 +1,9 @@
-opencv-python>=4.8.0
-numpy>=1.24.0
-hailo-platform>=4.17.0
-streamlit>=1.28.0
-pandas>=2.0.0
-Pillow>=10.0.0
+opencv-python
+numpy
+hailo-platform
+streamlit
+pandas
+Pillow
 datetime
 threading
 queue
